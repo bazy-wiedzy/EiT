@@ -41,5 +41,8 @@ jobs:
             echo "::warning::Brak sekretu BAZY_WIEDZY_TOKEN: bazy-wiedzy.github.io przebuduje się dopiero w nocnym przebiegu albo po ręcznym uruchomieniu."
             exit 0
           fi
-          gh api repos/bazy-wiedzy/bazy-wiedzy.github.io/dispatches \
-            -f event_type=baza-zmieniona -f "client_payload[baza]=eit"
+          if ! wynik=$(gh api repos/bazy-wiedzy/bazy-wiedzy.github.io/dispatches \
+              -f event_type=baza-zmieniona -f "client_payload[baza]=eit" 2>&1); then
+            echo "::error::repository_dispatch odrzucony: $(echo "$wynik" | tr '\n' ' ')"
+            exit 1
+          fi
