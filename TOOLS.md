@@ -105,6 +105,22 @@
 | **scipy.ndimage** | Filtracja, morfologia, etykietowanie obiektów (w ćwiczeniach) |
 | **FFmpeg** | Kodowanie i dekodowanie wideo/audio, analiza strumieni, transmisja |
 
+## Bezpieczeństwo (moduł 28)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **OpenSSL** | Klucze, certyfikaty, prywatne CA, test połączeń TLS (`openssl s_client`) | [openssl.org](https://www.openssl.org/) |
+| **MCUboot** | Bezpieczny bootloader z podpisanymi obrazami (narzędzie `imgtool`) | [docs.mcuboot.com](https://docs.mcuboot.com/) |
+| **Wireshark** | Analiza ruchu sieciowego, w tym uzgadniania TLS | [wireshark.org](https://www.wireshark.org/) |
+| **ChipWhisperer** | Analiza mocy i wstrzykiwanie błędów | [GitHub](https://github.com/newaetech/chipwhisperer) |
+
+## Napędy elektryczne (moduł 29)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **SimpleFOC** | Otwarta biblioteka FOC dla BLDC i silników krokowych (Arduino, PlatformIO) | [docs.simplefoc.com](https://docs.simplefoc.com/) |
+| **scipy / numpy** | Symulacja modeli silników i pętli regulacji (w ćwiczeniach) | — |
+
 ## Obliczenia i analiza danych
 
 | Narzędzie | Do czego |

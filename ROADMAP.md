@@ -53,6 +53,11 @@ graph TD
     M19 --> M26
     M07 --> M27[27 Obraz, wideo i kompresja]
     M13 --> M27
+    M05 --> M28[28 Bezpieczeństwo i kryptografia]
+    M09 --> M28
+    M14 --> M28
+    M10 --> M29[29 Napędy elektryczne]
+    M15 --> M29
 ```
 
 ## Proponowany układ „semestralny”
@@ -67,7 +72,7 @@ Odpowiada typowemu 7-semestralnemu programowi inżynierskiemu EiT. Kolejność w
 | 4 | 04 Układy analogowe, 06 Sygnały i systemy (czas dyskretny), 11 Pole EM, 23 Technologia mikroelektroniczna | Najtrudniejszy semestr |
 | 5 | 07 CPS/DSP, 08 Miernictwo, 09 Mikrokontrolery, 10 Automatyka, 21 Procesy losowe i szum | Dużo praktyki |
 | 6 | 12 Technika w.cz., 13 Telekomunikacja, 15 Energoelektronika, 17 FPGA, 22 Optoelektronika i fotonika, 25 Przetworniki A/C, C/A i PLL | Wybór specjalizacji |
-| 7 | 14 Sieci, 16 PCB i EMC, 18 Projekt końcowy, 26 RTOS i Linux wbudowany; obieralne: 24 Elektroakustyka, 27 Obraz, wideo i kompresja | |
+| 7 | 14 Sieci, 16 PCB i EMC, 18 Projekt końcowy, 26 RTOS i Linux wbudowany, 28 Bezpieczeństwo i kryptografia; obieralne: 24 Elektroakustyka, 27 Obraz, wideo i kompresja, 29 Napędy elektryczne | |
 
 ## Szacowany nakład pracy
 
@@ -103,7 +108,9 @@ Szacunki dla osoby uczącej się od zera. Przy odświeżaniu wiedzy po studiach 
 | 25 Przetworniki A/C, C/A i PLL | 45–70 |
 | 26 RTOS i Linux wbudowany | 50–80 |
 | 27 Obraz, wideo i kompresja | 45–70 |
-| **Razem** | **~1650–2600** |
+| 28 Bezpieczeństwo i kryptografia | 45–70 |
+| 29 Napędy elektryczne | 45–70 |
+| **Razem** | **~1750–2750** |
 
 ## Przykładowy rytm tygodnia (16–20 h, 5 sesji)
 
@@ -137,6 +144,8 @@ Dla 8–10 h tygodniowo: połącz sesje 1+2 oraz 3+4, a test zrób co dwa tygodn
 - [ ] Dobieram i mierzę przetwornik A/C, projektuję jego otoczenie i syntezator PLL (25).
 - [ ] Piszę wielozadaniowe oprogramowanie na RTOS z analizą szeregowania i uruchamiam Linuksa na własnej płytce (26).
 - [ ] Przetwarzam i kompresuję obraz, wideo i dźwięk, rozumiem strumień transportowy (27).
+- [ ] Zabezpieczam urządzenie i jego komunikację: TLS, bezpieczny rozruch, ochrona kluczy, segmentacja sieci (28).
+- [ ] Steruję silnikami DC, krokowymi, BLDC i PMSM (FOC) i projektuję stopień mocy napędu (29).
 - [ ] Realizuję projekt od wymagań do weryfikacji pomiarowej (18).
 
 ## Ścieżka magisterska (II stopień)

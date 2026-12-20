@@ -74,6 +74,10 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [Linux kernel documentation](https://docs.kernel.org/) | Dokumentacja jądra: podsystemy, sterowniki, szeregowanie | 26 |
 | [R. Szeliski — Computer Vision: Algorithms and Applications, wyd. 2](https://szeliski.org/Book) | Obraz, kolor, filtracja, segmentacja, ruch | 27 |
 | [D. J. C. MacKay — Information Theory, Inference, and Learning Algorithms](http://www.inference.phy.cam.ac.uk/mackay/itila/) | Teoria informacji, kompresja, kodowanie | 13, 27 |
+| [D. Boneh, V. Shoup — A Graduate Course in Applied Cryptography](https://toc.cryptobook.us/) | Kryptografia stosowana: szyfry, MAC, klucz publiczny, protokoły | 28 |
+| [R. Anderson — Security Engineering, wyd. 3 (darmowe rozdziały)](https://www.cl.cam.ac.uk/~rja14/book.html) | Inżynieria bezpieczeństwa, ochrona fizyczna, kanały boczne | 28 |
+| [Microchip — Motor Control Algorithms (noty aplikacyjne)](https://www.microchip.com/en-us/solutions/technologies/motor-control-and-drive/motor-control-algorithms) | Silniki DC, krokowe, BLDC, indukcyjne, PMSM i ich sterowanie | 29 |
+| [SimpleFOC — dokumentacja](https://docs.simplefoc.com/) | Sterowanie polowo zorientowane w praktyce | 29 |
 
 ## Kursy uniwersyteckie (MIT OpenCourseWare i inne)
 
@@ -123,6 +127,8 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [nand2tetris](https://www.nand2tetris.org/) | Budowa komputera od bramki NAND w górę; darmowe narzędzia i projekty | 05, 17 |
 | [Stanford EE368 Digital Image Processing — materiały wykładowe](https://web.stanford.edu/class/ee368/handouts.html) | Przetwarzanie i kompresja obrazu, wideo | 27 |
 | [MIT 6.801 Machine Vision (2020)](https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020) | Wizja maszynowa | 27 |
+| [MIT 6.858 Computer Systems Security (2014)](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014) | Bezpieczeństwo systemów i sieci | 28 |
+| [MIT 6.685 Electric Machines (2013)](https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013) | Elektromechanika i maszyny elektryczne | 29 |
 
 ## Wykłady wideo i kanały
 
@@ -156,6 +162,13 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [Linux Foundation — Real-Time Linux: cyclictest](https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/cyclictest/start) | Pomiar opóźnień Linuksa czasu rzeczywistego | 26 |
 | [ITU-T T.81 — specyfikacja JPEG (PDF)](https://www.w3.org/Graphics/JPEG/itu-t81.pdf) | Kompresja JPEG | 27 |
 | [ITU-T H.222.0 — systemy MPEG-2 (strumień transportowy)](https://www.itu.int/rec/T-REC-H.222.0/en) | MPEG-TS | 27 |
+| [NIST SP 800-57 Part 1 Rev. 5 — zarządzanie kluczami](https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final) | Siła i cykl życia kluczy | 28 |
+| [RFC 9846 — TLS 1.3](https://www.rfc-editor.org/rfc/rfc9846.html) | Specyfikacja TLS 1.3 | 28 |
+| [MCUboot](https://docs.mcuboot.com/) i [Trusted Firmware-M](https://trustedfirmware-m.readthedocs.io/) | Bezpieczny rozruch mikrokontrolerów | 28 |
+| [ChipWhisperer (GitHub)](https://github.com/newaetech/chipwhisperer) | Ataki kanałami bocznymi i wstrzykiwanie błędów | 28 |
+| [ETSI EN 303 645 — Consumer IoT Security](https://www.etsi.org/technologies/consumer-iot-security) | Wymagania bezpieczeństwa IoT | 28 |
+| [Microchip AN1292 — Sensorless FOC for PMSM (PDF)](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/01292A.pdf) | FOC bezczujnikowe | 29 |
+| [onsemi TND6197 — Stepping Motors and Stepping Motor Control System (PDF)](https://www.onsemi.com/pub/Collateral/TND6197-D.PDF) | Silniki krokowe | 29 |
 
 ## Książki płatne (warto znać, do biblioteki)
 
@@ -195,6 +208,10 @@ Podane z tytułem i autorem — to klasyka, do której odwołuje się większoś
 - C. Simmonds — *Mastering Embedded Linux Programming* (Linux wbudowany)
 - R. C. Gonzalez, R. E. Woods — *Digital Image Processing* (przetwarzanie obrazu)
 - I. E. Richardson — *The H.264 Advanced Video Compression Standard* (kompresja wideo)
+- J.-P. Aumasson — *Serious Cryptography* (kryptografia)
+- S. Mangard, E. Oswald, T. Popp — *Power Analysis Attacks* (kanały boczne)
+- N. Mohan — *Electric Machines and Drives: A First Course* (napędy)
+- R. Krishnan — *Permanent Magnet Synchronous and Brushless DC Motor Drives* (PMSM i BLDC)
 - V. Dickason — *The Loudspeaker Design Cookbook* (zestawy głośnikowe)
 - S. M. Kay — *Fundamentals of Statistical Signal Processing*, t. I–II (estymacja i detekcja)
 - S. Haykin — *Adaptive Filter Theory* (filtry adaptacyjne)

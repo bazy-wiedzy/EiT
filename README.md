@@ -64,8 +64,10 @@ Otwarta, samodzielna ścieżka nauki obejmująca **pełny program kierunku Elekt
 | 25 | [Przetworniki A/C i C/A oraz synteza częstotliwości](modules/25-przetworniki-ac-ca-pll/) | Układy mieszane, Przetworniki danych, Syntezatory częstotliwości |
 | 26 | [Systemy operacyjne czasu rzeczywistego i Linux wbudowany](modules/26-rtos-i-embedded-linux/) | Systemy wbudowane, Systemy operacyjne czasu rzeczywistego |
 | 27 | [Przetwarzanie obrazu, wideo i kompresja](modules/27-obraz-wideo-kompresja/) | Cyfrowe przetwarzanie obrazów, Systemy multimedialne, Telewizja cyfrowa |
+| 28 | [Bezpieczeństwo i kryptografia](modules/28-bezpieczenstwo-i-kryptografia/) | Kryptografia, Bezpieczeństwo systemów teleinformatycznych |
+| 29 | [Napędy elektryczne i sterowanie silnikami](modules/29-napedy-elektryczne/) | Napęd elektryczny, Maszyny elektryczne, Sterowanie napędów |
 
-Moduły 19–27 obejmują przedmioty spoza głównego toku studiów; numeracja nie oznacza kolejności nauki — **programowanie (19) warto zacząć razem z matematyką**, a miejsce pozostałych pokazuje [ROADMAP.md](ROADMAP.md).
+Moduły 19–29 obejmują przedmioty spoza głównego toku studiów; numeracja nie oznacza kolejności nauki — **programowanie (19) warto zacząć razem z matematyką**, a miejsce pozostałych pokazuje [ROADMAP.md](ROADMAP.md).
 
 ### Ścieżka magisterska (II stopień)
 

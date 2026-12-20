@@ -8,7 +8,7 @@ Urządzenie oddane klientowi będzie pracować latami: z błędami, które wyjd�
 
 ### Bezpieczna aktualizacja
 
-- **Schemat A/B:** dwa sloty obrazu; nowy obraz zapisuje się do nieaktywnego, weryfikuje (CRC, a przede wszystkim **podpis cyfrowy** — moduł 28), a dopiero potem **atomowo** przełącza wskaźnik aktywnego slotu (np. dwie kopie zmiennych środowiska z licznikiem i CRC).
+- **Schemat A/B:** dwa sloty obrazu; nowy obraz zapisuje się do nieaktywnego, weryfikuje (CRC, a przede wszystkim **podpis cyfrowy** — [moduł 28](../28-bezpieczenstwo-i-kryptografia/)), a dopiero potem **atomowo** przełącza wskaźnik aktywnego slotu (np. dwie kopie zmiennych środowiska z licznikiem i CRC).
 - **Licznik prób i potwierdzenie:** bootloader uruchamia nowy obraz z licznikiem; aplikacja potwierdza poprawność dopiero po autoteście (komunikacja działa, czujniki odpowiadają). Brak potwierdzenia po $N$ próbach → **wycofanie** do starego slotu.
 - Warianty: aktualizacja z partycji odzyskiwania (mniej pamięci, dłuższa niedostępność), aktualizacje różnicowe (delta), w mikrokontrolerach bootloadery typu MCUboot. W Linuksie: SWUpdate, RAUC, Mender, OSTree.
 
