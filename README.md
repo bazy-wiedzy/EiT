@@ -61,8 +61,11 @@ Otwarta, samodzielna ścieżka nauki obejmująca **pełny program kierunku Elekt
 | 22 | [Optoelektronika i fotonika](modules/22-optoelektronika-fotonika/) | Optoelektronika, Technika światłowodowa |
 | 23 | [Technologia mikroelektroniczna](modules/23-technologia-mikroelektroniczna/) | Technologia elektronowa, Technologia układów scalonych |
 | 24 | [Elektroakustyka](modules/24-elektroakustyka/) | Elektroakustyka, Technika audio |
+| 25 | [Przetworniki A/C i C/A oraz synteza częstotliwości](modules/25-przetworniki-ac-ca-pll/) | Układy mieszane, Przetworniki danych, Syntezatory częstotliwości |
+| 26 | [Systemy operacyjne czasu rzeczywistego i Linux wbudowany](modules/26-rtos-i-embedded-linux/) | Systemy wbudowane, Systemy operacyjne czasu rzeczywistego |
+| 27 | [Przetwarzanie obrazu, wideo i kompresja](modules/27-obraz-wideo-kompresja/) | Cyfrowe przetwarzanie obrazów, Systemy multimedialne, Telewizja cyfrowa |
 
-Moduły 19–24 obejmują przedmioty spoza głównego toku studiów; numeracja nie oznacza kolejności nauki — **programowanie (19) warto zacząć razem z matematyką**, a miejsce pozostałych pokazuje [ROADMAP.md](ROADMAP.md).
+Moduły 19–27 obejmują przedmioty spoza głównego toku studiów; numeracja nie oznacza kolejności nauki — **programowanie (19) warto zacząć razem z matematyką**, a miejsce pozostałych pokazuje [ROADMAP.md](ROADMAP.md).
 
 ### Ścieżka magisterska (II stopień)
 

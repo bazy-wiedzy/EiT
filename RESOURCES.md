@@ -67,6 +67,13 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [R. S. Sutton, A. G. Barto — Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book.html) | Uczenie ze wzmocnieniem | M06 |
 | [I. Goodfellow, Y. Bengio, A. Courville — Deep Learning](https://www.deeplearningbook.org) | Sieci neuronowe — podstawy teoretyczne | M06 |
 | [Dive into Deep Learning](https://d2l.ai) | Interaktywna książka z kodem: od regresji do sieci głębokich | M06 |
+| [Analog Devices — The Data Conversion Handbook (W. Kester)](https://www.analog.com/en/resources/technical-books/data-conversion-handbook.html) | Przetworniki A/C i C/A: podstawy, architektury, testowanie, współpraca, zegary | 25 |
+| [D. Banerjee — PLL Performance, Simulation, and Design (Texas Instruments, PDF)](https://www.ti.com/lit/ml/snaa106c/snaa106c.pdf) | Pętle PLL i syntezatory częstotliwości | 25 |
+| [FreeRTOS Kernel Book (GitHub)](https://github.com/FreeRTOS/FreeRTOS-Kernel-Book) | Oficjalny podręcznik FreeRTOS | 26 |
+| [Bootlin — Embedded Linux system development (slajdy i laboratoria)](https://bootlin.com/training/embedded-linux/) | Linux wbudowany od podstaw | 26 |
+| [Linux kernel documentation](https://docs.kernel.org/) | Dokumentacja jądra: podsystemy, sterowniki, szeregowanie | 26 |
+| [R. Szeliski — Computer Vision: Algorithms and Applications, wyd. 2](https://szeliski.org/Book) | Obraz, kolor, filtracja, segmentacja, ruch | 27 |
+| [D. J. C. MacKay — Information Theory, Inference, and Learning Algorithms](http://www.inference.phy.cam.ac.uk/mackay/itila/) | Teoria informacji, kompresja, kodowanie | 13, 27 |
 
 ## Kursy uniwersyteckie (MIT OpenCourseWare i inne)
 
@@ -114,6 +121,8 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [MIT 6.036 Introduction to Machine Learning (2020)](https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/) | Podstawy uczenia maszynowego | M06 |
 | [MIT 6.011 Signals, Systems and Inference (2018)](https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/) | Procesy losowe w układach LTI, widmo mocy, estymacja | 21 |
 | [nand2tetris](https://www.nand2tetris.org/) | Budowa komputera od bramki NAND w górę; darmowe narzędzia i projekty | 05, 17 |
+| [Stanford EE368 Digital Image Processing — materiały wykładowe](https://web.stanford.edu/class/ee368/handouts.html) | Przetwarzanie i kompresja obrazu, wideo | 27 |
+| [MIT 6.801 Machine Vision (2020)](https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020) | Wizja maszynowa | 27 |
 
 ## Wykłady wideo i kanały
 
@@ -140,6 +149,13 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [Texas Instruments — Transimpedance Considerations for High-Speed Amplifiers (SBOA122)](https://www.ti.com/lit/sboa122) | Wzmacniacze transimpedancyjne | 22 |
 | [ASML — Lithography principles: Rayleigh criterion](https://www.asml.com/technology/lithography-principles/rayleigh-criterion) | Rozdzielczość litografii | 23 |
 | [TDK InvenSense — AN-1112: Microphone Specifications Explained](https://invensense.tdk.com/?p=6991) | Parametry mikrofonów | 24 |
+| [Analog Devices MT-229 — wyprowadzenie SNR = 6,02N + 1,76 dB](https://www.analog.com/MT-229) | Kwantyzacja i zysk przetwarzania | 25 |
+| [B. Murmann — ADC Performance Survey (GitHub)](https://github.com/bmurmann/ADC-survey) | Dane publikowanych przetworników A/C | 25 |
+| [Devicetree Specification](https://www.devicetree.org/specifications) | Format drzewa urządzeń | 26 |
+| [The Buildroot user manual](https://buildroot.org/downloads/manual/manual.html) | System budowania obrazów Linuksa | 26 |
+| [Linux Foundation — Real-Time Linux: cyclictest](https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/cyclictest/start) | Pomiar opóźnień Linuksa czasu rzeczywistego | 26 |
+| [ITU-T T.81 — specyfikacja JPEG (PDF)](https://www.w3.org/Graphics/JPEG/itu-t81.pdf) | Kompresja JPEG | 27 |
+| [ITU-T H.222.0 — systemy MPEG-2 (strumień transportowy)](https://www.itu.int/rec/T-REC-H.222.0/en) | MPEG-TS | 27 |
 
 ## Książki płatne (warto znać, do biblioteki)
 
@@ -173,6 +189,12 @@ Podane z tytułem i autorem — to klasyka, do której odwołuje się większoś
 - G. Keiser — *Optical Fiber Communications* (światłowody)
 - J. D. Plummer, M. D. Deal, P. B. Griffin — *Silicon VLSI Technology* (technologia)
 - D. Self — *Audio Power Amplifier Design* (wzmacniacze audio)
+- B. Razavi — *Principles of Data Conversion System Design* (przetworniki A/C i C/A)
+- R. Schreier, G. C. Temes — *Understanding Delta-Sigma Data Converters* (przetworniki sigma-delta)
+- G. Buttazzo — *Hard Real-Time Computing Systems* (szeregowanie czasu rzeczywistego)
+- C. Simmonds — *Mastering Embedded Linux Programming* (Linux wbudowany)
+- R. C. Gonzalez, R. E. Woods — *Digital Image Processing* (przetwarzanie obrazu)
+- I. E. Richardson — *The H.264 Advanced Video Compression Standard* (kompresja wideo)
 - V. Dickason — *The Loudspeaker Design Cookbook* (zestawy głośnikowe)
 - S. M. Kay — *Fundamentals of Statistical Signal Processing*, t. I–II (estymacja i detekcja)
 - S. Haykin — *Adaptive Filter Theory* (filtry adaptacyjne)

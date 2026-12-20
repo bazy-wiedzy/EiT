@@ -90,6 +90,21 @@
 |---|---|---|
 | **REW (Room EQ Wizard)** | Pomiar charakterystyk głośników i pomieszczeń, odpowiedź impulsowa, czas pogłosu | [roomeqwizard.com](https://roomeqwizard.com) |
 
+## Systemy wbudowane i Linux (moduł 26)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **FreeRTOS** | Jądro czasu rzeczywistego dla mikrokontrolerów | [FreeRTOS Kernel Book (GitHub)](https://github.com/FreeRTOS/FreeRTOS-Kernel-Book) |
+| **Buildroot** | Budowa obrazu Linuksa (toolchain, jądro, bootloader, system plików) | [buildroot.org](https://buildroot.org/downloads/manual/manual.html) |
+| **rt-tests (cyclictest)** | Pomiar opóźnień Linuksa czasu rzeczywistego | [wiki.linuxfoundation.org](https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/cyclictest/start) |
+
+## Obraz i wideo (moduł 27)
+
+| Narzędzie | Do czego |
+|---|---|
+| **scipy.ndimage** | Filtracja, morfologia, etykietowanie obiektów (w ćwiczeniach) |
+| **FFmpeg** | Kodowanie i dekodowanie wideo/audio, analiza strumieni, transmisja |
+
 ## Obliczenia i analiza danych
 
 | Narzędzie | Do czego |
