@@ -141,6 +141,20 @@
 | **udsoncan + can-isotp** | Klient UDS i transport ISO-TP w Pythonie | [udsoncan.readthedocs.io](https://udsoncan.readthedocs.io/) |
 | **cantools** | Pliki DBC: dekodowanie i kodowanie sygnałów CAN | [github.com/cantools/cantools](https://github.com/cantools/cantools) |
 
+## Fotowoltaika i magazyny energii (moduł 32)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **PVGIS** | Dane promieniowania i symulacja uzysku dla dowolnej lokalizacji (także API) | [joint-research-centre.ec.europa.eu/pvgis-online-tool_en](https://joint-research-centre.ec.europa.eu/pvgis-online-tool_en) |
+| **pvlib python** | Położenie Słońca, modele nieba, model jednodiodowy, symulacja systemów PV | [pvlib-python.readthedocs.io](https://pvlib-python.readthedocs.io/en/stable/user_guide/modeling_topics/singlediode.html) |
+
+## Testowanie i niezawodność (moduł 33)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **scipy.stats / numpy** | Rozkłady, estymacja Weibulla, przedziały ufności (w ćwiczeniach) | — |
+| **OpenOCD** | Dostęp JTAG: programowanie, debugowanie, operacje boundary scan | [openocd.org](https://openocd.org/) |
+
 ## Radiolokacja, GNSS i sieci 5G (ścieżka magisterska, M07–M08)
 
 | Narzędzie | Do czego | Gdzie |

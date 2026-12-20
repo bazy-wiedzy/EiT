@@ -63,6 +63,11 @@ graph TD
     M09 --> M31[31 Elektronika samochodowa]
     M15 --> M31
     M30 --> M31
+    M03 --> M32[32 Fotowoltaika i magazyny energii]
+    M15 --> M32
+    M00 --> M33[33 Testowanie i niezawodność]
+    M05 --> M33
+    M16 --> M33
 ```
 
 ## Proponowany układ „semestralny”
@@ -77,7 +82,7 @@ Odpowiada typowemu 7-semestralnemu programowi inżynierskiemu EiT. Kolejność w
 | 4 | 04 Układy analogowe, 06 Sygnały i systemy (czas dyskretny), 11 Pole EM, 23 Technologia mikroelektroniczna | Najtrudniejszy semestr |
 | 5 | 07 CPS/DSP, 08 Miernictwo, 09 Mikrokontrolery, 10 Automatyka, 21 Procesy losowe i szum | Dużo praktyki |
 | 6 | 12 Technika w.cz., 13 Telekomunikacja, 15 Energoelektronika, 17 FPGA, 22 Optoelektronika i fotonika, 25 Przetworniki A/C, C/A i PLL | Wybór specjalizacji |
-| 7 | 14 Sieci, 16 PCB i EMC, 18 Projekt końcowy, 26 RTOS i Linux wbudowany, 28 Bezpieczeństwo i kryptografia; obieralne: 24 Elektroakustyka, 27 Obraz, wideo i kompresja, 29 Napędy elektryczne, 30 Sieci przemysłowe i IoT, 31 Elektronika samochodowa | |
+| 7 | 14 Sieci, 16 PCB i EMC, 18 Projekt końcowy, 26 RTOS i Linux wbudowany, 28 Bezpieczeństwo i kryptografia; obieralne: 24 Elektroakustyka, 27 Obraz, wideo i kompresja, 29 Napędy elektryczne, 30 Sieci przemysłowe i IoT, 31 Elektronika samochodowa, 32 Fotowoltaika i magazyny energii, 33 Testowanie i niezawodność | |
 
 ## Szacowany nakład pracy
 
@@ -117,7 +122,9 @@ Szacunki dla osoby uczącej się od zera. Przy odświeżaniu wiedzy po studiach 
 | 29 Napędy elektryczne | 45–70 |
 | 30 Sieci przemysłowe i IoT | 45–70 |
 | 31 Elektronika samochodowa | 45–70 |
-| **Razem** | **~1840–2890** |
+| 32 Fotowoltaika i magazyny energii | 45–70 |
+| 33 Testowanie i niezawodność | 45–70 |
+| **Razem** | **~1930–3030** |
 
 ## Przykładowy rytm tygodnia (16–20 h, 5 sesji)
 
@@ -155,6 +162,8 @@ Dla 8–10 h tygodniowo: połącz sesje 1+2 oraz 3+4, a test zrób co dwa tygodn
 - [ ] Steruję silnikami DC, krokowymi, BLDC i PMSM (FOC) i projektuję stopień mocy napędu (29).
 - [ ] Projektuję komunikację w automatyce i system IoT: Modbus, CAN, Ethernet przemysłowy, MQTT/OPC UA, BLE, LoRaWAN, budżet energii (30).
 - [ ] Projektuję sterownik samochodowy: zasilanie z ochroną, CAN FD/LIN/Ethernet, diagnostyka UDS, ISO 26262 i cyberbezpieczeństwo (31).
+- [ ] Projektuję instalację PV z magazynem: uzysk, model ogniwa, MPPT, falownik sieciowy, BMS i opłacalność (32).
+- [ ] Oceniam i wykazuję niezawodność urządzenia, planuję badania przyspieszone i strategię testów produkcyjnych (33).
 - [ ] Realizuję projekt od wymagań do weryfikacji pomiarowej (18).
 
 ## Ścieżka magisterska (II stopień)

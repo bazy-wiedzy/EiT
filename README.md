@@ -69,8 +69,10 @@ Otwarta, samodzielna ścieżka nauki obejmująca **pełny program kierunku Elekt
 | 29 | [Napędy elektryczne i sterowanie silnikami](modules/29-napedy-elektryczne/) | Napęd elektryczny, Maszyny elektryczne, Sterowanie napędów |
 | 30 | [Sieci przemysłowe i Internet rzeczy](modules/30-sieci-przemyslowe-i-iot/) | Sieci przemysłowe, Systemy rozproszone w automatyce, Internet rzeczy |
 | 31 | [Elektronika samochodowa](modules/31-elektronika-samochodowa/) | Elektronika samochodowa, Systemy wbudowane w pojazdach, Bezpieczeństwo funkcjonalne |
+| 32 | [Fotowoltaika i magazyny energii](modules/32-fotowoltaika-i-magazyny-energii/) | Odnawialne źródła energii, Systemy fotowoltaiczne, Magazynowanie energii |
+| 33 | [Testowanie i niezawodność](modules/33-testowanie-i-niezawodnosc/) | Niezawodność urządzeń elektronicznych, Diagnostyka i testowanie, Jakość |
 
-Moduły 19–31 obejmują przedmioty spoza głównego toku studiów; numeracja nie oznacza kolejności nauki — **programowanie (19) warto zacząć razem z matematyką**, a miejsce pozostałych pokazuje [ROADMAP.md](ROADMAP.md).
+Moduły 19–33 obejmują przedmioty spoza głównego toku studiów; numeracja nie oznacza kolejności nauki — **programowanie (19) warto zacząć razem z matematyką**, a miejsce pozostałych pokazuje [ROADMAP.md](ROADMAP.md).
 
 ### Ścieżka magisterska (II stopień)
 

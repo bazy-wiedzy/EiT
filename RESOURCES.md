@@ -85,6 +85,9 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [OpenThread — Thread Primer](https://openthread.io/guides/thread-primer) | Sieci Thread: role, routing, 6LoWPAN | 30 |
 | [The Things Network — dokumentacja LoRaWAN](https://www.thethingsnetwork.org/docs/lorawan/duty-cycle/) | LoRaWAN od podstaw, duty cycle | 30 |
 | [CSS Electronics — UDS Explained](https://www.csselectronics.com/pages/uds-protocol-tutorial-unified-diagnostic-services) | Diagnostyka UDS i ISO-TP | 31 |
+| [PVEducation (C. Honsberg, S. Bowden)](https://pveducation.org/pvcdrom/welcome-to-pvcdrom) | Fotowoltaika od fizyki ogniwa po system | 32 |
+| [A. Smets i in. — Solar Energy (TU Delft, PDF)](https://courses.edx.org/c4x/DelftX/ET.3034TU/asset/solar_energy_v1.1.pdf) | Podręcznik fotowoltaiki | 32 |
+| [NIST/SEMATECH e-Handbook — rozdz. 8: Reliability](https://itl.nist.gov/div898/handbook/apr/apr.htm) | Niezawodność, badania przyspieszone, analiza Weibulla | 33 |
 
 ## Kursy uniwersyteckie (MIT OpenCourseWare i inne)
 
@@ -205,6 +208,14 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [AUTOSAR — standardy](https://autosar.org/standards) | Classic/Adaptive Platform, SecOC, SOME/IP | 31 |
 | [UN Regulation No. 155 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2025/5/oj/eng) | Cyberbezpieczeństwo pojazdów | 31 |
 | [Euro NCAP — Crash Avoidance Frontal Collisions (PDF, 2026)](https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Crash_Avoidance_Frontal_Collisions_v1_2_220d87e28a.pdf) | Testy systemów AEB | 31 |
+| [PVGIS (JRC Komisji Europejskiej)](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en) | Promieniowanie słoneczne i uzysk PV | 32 |
+| [Battery University — BU-808](https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries) | Starzenie ogniw litowo-jonowych | 32 |
+| [G. Plett — The role of battery management in EVs (PDF)](https://aspire.usu.edu/wp-content/uploads/2024/07/ASPIRE_ETS_S24_ver1-1.pdf) | Modele ogniw i algorytmy BMS | 32 |
+| [Rozporządzenie (UE) 2016/631 — NC RfG](https://eur-lex.europa.eu/eli/reg/2016/631/2016-04-27/eng/pdf) | Wymagania przyłączenia generatorów | 32 |
+| [MIL-HDBK-217F (PDF)](https://www.navsea.navy.mil/Portals/103/Documents/NSWC_Crane/SD-18/Test%20Methods/MILHDBK217.pdf) | Klasyczna predykcja niezawodności | 33 |
+| [NASA — Fault Tree Handbook (PDF)](https://extapps.ksc.nasa.gov/reliability/Documents/Fault_Tree_Handbook_with_Aerospace_Applications_August_2002.pdf) | Drzewa uszkodzeń | 33 |
+| [TI SCTA028 — wprowadzenie do IEEE 1149.1 (PDF)](https://ti.com/lit/an/scta028/scta028.pdf) | Boundary scan | 33 |
+| [Automotive Electronics Council — dokumenty AEC-Q](http://www.aecouncil.com/) | Kwalifikacja elementów | 31, 33 |
 
 ## Książki płatne (warto znać, do biblioteki)
 
@@ -259,6 +270,10 @@ Podane z tytułem i autorem — to klasyka, do której odwołuje się większoś
 - O. Hersent, D. Boswarthick, O. Elloumi — *The Internet of Things: Key Applications and Protocols* (IoT)
 - Robert Bosch GmbH — *Automotive Handbook* (technika samochodowa)
 - N. Navet, F. Simonot-Lion (red.) — *Automotive Embedded Systems Handbook* (elektronika samochodowa)
+- G. Plett — *Battery Management Systems*, t. 1–2 (BMS)
+- R. Teodorescu, M. Liserre, P. Rodríguez — *Grid Converters for Photovoltaic and Wind Power Systems* (falowniki sieciowe)
+- P. O'Connor, A. Kleyner — *Practical Reliability Engineering* (niezawodność)
+- M. Bushnell, V. Agrawal — *Essentials of Electronic Testing* (testowanie układów)
 - V. Dickason — *The Loudspeaker Design Cookbook* (zestawy głośnikowe)
 - S. M. Kay — *Fundamentals of Statistical Signal Processing*, t. I–II (estymacja i detekcja)
 - S. Haykin — *Adaptive Filter Theory* (filtry adaptacyjne)
