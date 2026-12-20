@@ -81,6 +81,10 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [R. Anderson — Security Engineering, wyd. 3 (darmowe rozdziały)](https://www.cl.cam.ac.uk/~rja14/book.html) | Inżynieria bezpieczeństwa, ochrona fizyczna, kanały boczne | 28 |
 | [Microchip — Motor Control Algorithms (noty aplikacyjne)](https://www.microchip.com/en-us/solutions/technologies/motor-control-and-drive/motor-control-algorithms) | Silniki DC, krokowe, BLDC, indukcyjne, PMSM i ich sterowanie | 29 |
 | [SimpleFOC — dokumentacja](https://docs.simplefoc.com/) | Sterowanie polowo zorientowane w praktyce | 29 |
+| [OPC UA Online Reference](https://reference.opcfoundation.org/) | Pełne specyfikacje OPC UA online | 30 |
+| [OpenThread — Thread Primer](https://openthread.io/guides/thread-primer) | Sieci Thread: role, routing, 6LoWPAN | 30 |
+| [The Things Network — dokumentacja LoRaWAN](https://www.thethingsnetwork.org/docs/lorawan/duty-cycle/) | LoRaWAN od podstaw, duty cycle | 30 |
+| [CSS Electronics — UDS Explained](https://www.csselectronics.com/pages/uds-protocol-tutorial-unified-diagnostic-services) | Diagnostyka UDS i ISO-TP | 31 |
 
 ## Kursy uniwersyteckie (MIT OpenCourseWare i inne)
 
@@ -188,6 +192,19 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [ETSI EN 303 645 — Consumer IoT Security](https://www.etsi.org/technologies/consumer-iot-security) | Wymagania bezpieczeństwa IoT | 28 |
 | [Microchip AN1292 — Sensorless FOC for PMSM (PDF)](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/01292A.pdf) | FOC bezczujnikowe | 29 |
 | [onsemi TND6197 — Stepping Motors and Stepping Motor Control System (PDF)](https://www.onsemi.com/pub/Collateral/TND6197-D.PDF) | Silniki krokowe | 29 |
+| [Modbus Organization — specyfikacje](https://modbus.org/modbus-specifications) | Modbus Application Protocol i Serial Line | 30 |
+| [TI SLOA101 — Introduction to the Controller Area Network (PDF)](https://www.ti.com/lit/pdf/sloa101) | Podstawy CAN | 30, 31 |
+| [EtherCAT Technology Group — technologia](https://www.ethercat.org/en/technology.html) | EtherCAT i zegary rozproszone | 30 |
+| [PROFINET System Description (PI, PDF)](https://se.profibus.com/fileadmin/media/downloadsection/technical_description_%26_books/PROFINET_System_Description_engl_2018_Update.pdf) | PROFINET RT/IRT | 30 |
+| [OASIS MQTT 5.0](https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html) | Norma MQTT | 30 |
+| [Semtech — LoRa Modem Design Guide (PDF)](https://www.mouser.com/pdfdocs/semtech-lora-modem-design.pdf) | Modulacja LoRa, czas w eterze | 30 |
+| [GSMA — Mobile IoT Deployment Guide (PDF, 2026)](https://www.gsma.com/solutions-and-impact/technologies/internet-of-things/wp-content/uploads/2026/02/Mobile-IoT-Deployment-Guide-digital.pdf) | NB-IoT i LTE-M | 30 |
+| [CAN in Automation — CAN FD](https://www.can-cia.org/can-knowledge/can-fd-the-basic-idea) i [CAN XL](https://www.can-cia.org/can-knowledge/can-xl) | CAN nowej generacji | 30, 31 |
+| [LIN Specification Package 2.2A (PDF)](https://community.nxp.com/pwmxy87654/attachments/pwmxy87654/16-bit/18786/3/LIN_Specification_Package_2.2A.pdf) | Specyfikacja LIN | 31 |
+| [TI SNOAAA1 — Protection against unsuppressed load dump (PDF)](https://ti.com/lit/pdf/snoaaa1) | Zrzut obciążenia i ochrona wejścia | 31 |
+| [AUTOSAR — standardy](https://autosar.org/standards) | Classic/Adaptive Platform, SecOC, SOME/IP | 31 |
+| [UN Regulation No. 155 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2025/5/oj/eng) | Cyberbezpieczeństwo pojazdów | 31 |
+| [Euro NCAP — Crash Avoidance Frontal Collisions (PDF, 2026)](https://cdn.euroncap.com/cars/assets/Euro_NCAP_Protocol_Crash_Avoidance_Frontal_Collisions_v1_2_220d87e28a.pdf) | Testy systemów AEB | 31 |
 
 ## Książki płatne (warto znać, do biblioteki)
 
@@ -238,6 +255,10 @@ Podane z tytułem i autorem — to klasyka, do której odwołuje się większoś
 - S. Mangard, E. Oswald, T. Popp — *Power Analysis Attacks* (kanały boczne)
 - N. Mohan — *Electric Machines and Drives: A First Course* (napędy)
 - R. Krishnan — *Permanent Magnet Synchronous and Brushless DC Motor Drives* (PMSM i BLDC)
+- R. Zurawski (red.) — *Industrial Communication Technology Handbook* (sieci przemysłowe)
+- O. Hersent, D. Boswarthick, O. Elloumi — *The Internet of Things: Key Applications and Protocols* (IoT)
+- Robert Bosch GmbH — *Automotive Handbook* (technika samochodowa)
+- N. Navet, F. Simonot-Lion (red.) — *Automotive Embedded Systems Handbook* (elektronika samochodowa)
 - V. Dickason — *The Loudspeaker Design Cookbook* (zestawy głośnikowe)
 - S. M. Kay — *Fundamentals of Statistical Signal Processing*, t. I–II (estymacja i detekcja)
 - S. Haykin — *Adaptive Filter Theory* (filtry adaptacyjne)

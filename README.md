@@ -67,8 +67,10 @@ Otwarta, samodzielna ścieżka nauki obejmująca **pełny program kierunku Elekt
 | 27 | [Przetwarzanie obrazu, wideo i kompresja](modules/27-obraz-wideo-kompresja/) | Cyfrowe przetwarzanie obrazów, Systemy multimedialne, Telewizja cyfrowa |
 | 28 | [Bezpieczeństwo i kryptografia](modules/28-bezpieczenstwo-i-kryptografia/) | Kryptografia, Bezpieczeństwo systemów teleinformatycznych |
 | 29 | [Napędy elektryczne i sterowanie silnikami](modules/29-napedy-elektryczne/) | Napęd elektryczny, Maszyny elektryczne, Sterowanie napędów |
+| 30 | [Sieci przemysłowe i Internet rzeczy](modules/30-sieci-przemyslowe-i-iot/) | Sieci przemysłowe, Systemy rozproszone w automatyce, Internet rzeczy |
+| 31 | [Elektronika samochodowa](modules/31-elektronika-samochodowa/) | Elektronika samochodowa, Systemy wbudowane w pojazdach, Bezpieczeństwo funkcjonalne |
 
-Moduły 19–29 obejmują przedmioty spoza głównego toku studiów; numeracja nie oznacza kolejności nauki — **programowanie (19) warto zacząć razem z matematyką**, a miejsce pozostałych pokazuje [ROADMAP.md](ROADMAP.md).
+Moduły 19–31 obejmują przedmioty spoza głównego toku studiów; numeracja nie oznacza kolejności nauki — **programowanie (19) warto zacząć razem z matematyką**, a miejsce pozostałych pokazuje [ROADMAP.md](ROADMAP.md).
 
 ### Ścieżka magisterska (II stopień)
 

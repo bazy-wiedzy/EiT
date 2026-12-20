@@ -121,6 +121,26 @@
 | **SimpleFOC** | Otwarta biblioteka FOC dla BLDC i silników krokowych (Arduino, PlatformIO) | [docs.simplefoc.com](https://docs.simplefoc.com/) |
 | **scipy / numpy** | Symulacja modeli silników i pętli regulacji (w ćwiczeniach) | — |
 
+## Sieci przemysłowe i IoT (moduł 30)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **pymodbus** | Klient i serwer Modbus RTU/TCP w Pythonie, symulator urządzeń | [github.com/pymodbus-dev/pymodbus](https://github.com/pymodbus-dev/pymodbus) |
+| **Eclipse Mosquitto** | Broker MQTT z TLS i listami dostępu | [mosquitto.org](https://mosquitto.org/) |
+| **open62541** | Otwarty stos OPC UA w C (także na mikrokontrolery) | [open62541.org](https://www.open62541.org/) |
+| **SOEM** | Otwarty sterownik (master) EtherCAT | [github.com/OpenEtherCATsociety/SOEM](https://github.com/OpenEtherCATsociety/SOEM) |
+| **OpenThread / OTNS** | Stos Thread i symulator sieci | [openthread.io](https://openthread.io/) |
+| **Wireshark** | Analiza Modbus TCP, MQTT, OPC UA, PROFINET, EtherCAT | [wireshark.org](https://www.wireshark.org/) |
+
+## Elektronika samochodowa (moduł 31)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **SocketCAN + can-utils** | CAN i CAN FD w Linuksie (`candump`, `cansend`, wirtualny `vcan`) | [docs.kernel.org — SocketCAN](https://docs.kernel.org/networking/can.html) |
+| **python-can** | Obsługa interfejsów CAN z Pythona | [python-can.readthedocs.io](https://python-can.readthedocs.io/) |
+| **udsoncan + can-isotp** | Klient UDS i transport ISO-TP w Pythonie | [udsoncan.readthedocs.io](https://udsoncan.readthedocs.io/) |
+| **cantools** | Pliki DBC: dekodowanie i kodowanie sygnałów CAN | [github.com/cantools/cantools](https://github.com/cantools/cantools) |
+
 ## Radiolokacja, GNSS i sieci 5G (ścieżka magisterska, M07–M08)
 
 | Narzędzie | Do czego | Gdzie |
