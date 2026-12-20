@@ -17,7 +17,7 @@ SRC = os.path.join(OUT, "src")
 REPO = "https://github.com/bazy-wiedzy/EiT"
 LINK = re.compile(r"(\]\()([^)\s]+)(\))")
 
-PLIKI_GLOWNE = ["README.md", "ROADMAP.md", "RESOURCES.md", "TOOLS.md", "LICENSE.md"]
+PLIKI_GLOWNE = ["README.md", "ROADMAP.md", "RESOURCES.md", "TOOLS.md", "SLOWNICZEK.md", "ZADANIA-PRZEKROJOWE.md", "LICENSE.md"]
 
 
 def cel_strony(sciezka_repo):
@@ -128,7 +128,8 @@ nav = ["nav:", "  - Start: index.md", "  - Roadmapa: ROADMAP.md", "  - Moduły:"
 nav += menu_modulow("modules")
 nav += ["  - Ścieżka magisterska:", "    - masters/index.md"]
 nav += menu_modulow("masters")
-nav += ["  - Materiały:", "    - Źródła: RESOURCES.md", "    - Narzędzia: TOOLS.md", "    - Licencja: LICENSE.md"]
+nav += ["  - Materiały:", "    - Źródła: RESOURCES.md", "    - Narzędzia: TOOLS.md", "    - Słowniczek PL–EN: SLOWNICZEK.md",
+        "    - Zadania przekrojowe: ZADANIA-PRZEKROJOWE.md", "    - Licencja: LICENSE.md"]
 
 os.makedirs(os.path.join(SRC, "javascripts"), exist_ok=True)
 shutil.copy(os.path.join(ROOT, "tools", "site", "mathjax.js"), os.path.join(SRC, "javascripts", "mathjax.js"))

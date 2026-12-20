@@ -17,6 +17,7 @@ Otwarta, samodzielna ścieżka nauki obejmująca **pełny program kierunku Elekt
 1. Przeczytaj [ROADMAP.md](ROADMAP.md) — kolejność modułów, zależności między nimi i szacowany czas.
 2. Zainstaluj narzędzia z [TOOLS.md](TOOLS.md) (wszystkie darmowe).
 3. Przejrzyj [RESOURCES.md](RESOURCES.md) — główne darmowe podręczniki i kursy, do których odwołują się moduły.
+   Angielskie odpowiedniki terminów znajdziesz w [SLOWNICZEK.md](SLOWNICZEK.md), a zadania łączące wiele modułów — w [ZADANIA-PRZEKROJOWE.md](ZADANIA-PRZEKROJOWE.md).
 4. Przerabiaj moduły po kolei. Każdy temat ma ten sam układ:
 
 | Sekcja | Co zawiera |
