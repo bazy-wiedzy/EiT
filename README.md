@@ -92,6 +92,8 @@ Osobny katalog [masters/](masters/) zawiera moduły na poziomie studiów drugieg
 | M10 | [MEMS i czujniki inteligentne](masters/M10-mems-i-czujniki-inteligentne/) (akcelerometr, żyroskop, ciśnienie, mikrofon, kalibracja, Allan, fuzja IMU, TinyML) |
 | M11 | [Akceleratory AI w sprzęcie](masters/M11-akceleratory-ai-w-sprzecie/) (roofline, kwantyzacja, tablice systoliczne, przepływ danych, GPU, FPGA i TinyML, obliczenia w pamięci, LLM) |
 | M12 | [Fotonika krzemowa](masters/M12-fotonika-krzemowa/) (falowody SOI, sprzęgacze, pierścienie, modulatory, Ge-PD, budżet łącza, CPO, siatki MZI) |
+| M13 | [Elektronika kosmiczna](masters/M13-elektronika-kosmiczna/) (orbity, promieniowanie, TMR i EDAC, zasilanie, termika, łączność CCSDS, OBC i FDIR, ADCS) |
+| M14 | [Technika kwantowa](masters/M14-technika-kwantowa/) (kubit, transmon, dekoherencja, DRAG, kriogenika, odczyt z JPA, korekcja błędów, QKD i PQC) |
 
 ---
 

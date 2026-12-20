@@ -184,6 +184,8 @@ Po module 18 (lub równolegle z ostatnimi modułami) można przejść do moduł�
 | M10 MEMS i czujniki inteligentne | 04, 09, 21, 23, M01 | 55–80 |
 | M11 Akceleratory AI w sprzęcie | 05, 17, 19, M03, M06 | 55–80 |
 | M12 Fotonika krzemowa | 11, 13, 22, 23 | 50–75 |
+| M13 Elektronika kosmiczna | 10, 13, 15, 26, 33 | 50–75 |
+| M14 Technika kwantowa | 00, 02, 12, 21, 28 | 50–75 |
 
-Dla rytmu 16–20 h tygodniowo każdy moduł to ok. 4–6 tygodni; najlepiej zakończyć go projektem modułowym (np. tracker z fuzją czujników, symulator łącza MIMO z LDPC, układ zgłoszony do Tiny Tapeout, front-end 2,4 GHz zmierzony analizatorem wektorowym, własny modem na ADALM-Pluto, regulator i klasyfikator usterek na mikrokontrolerze, radar FMCW lub odbiornik GNSS z SDR, laboratoryjna sieć 5G na otwartym oprogramowaniu, monitor EKG i PPG na baterii, moduł orientacji z IMU, tablica systoliczna INT8 na FPGA, układ fotoniczny w otwartym PDK).
+Dla rytmu 16–20 h tygodniowo każdy moduł to ok. 4–6 tygodni; najlepiej zakończyć go projektem modułowym (np. tracker z fuzją czujników, symulator łącza MIMO z LDPC, układ zgłoszony do Tiny Tapeout, front-end 2,4 GHz zmierzony analizatorem wektorowym, własny modem na ADALM-Pluto, regulator i klasyfikator usterek na mikrokontrolerze, radar FMCW lub odbiornik GNSS z SDR, laboratoryjna sieć 5G na otwartym oprogramowaniu, monitor EKG i PPG na baterii, moduł orientacji z IMU, tablica systoliczna INT8 na FPGA, układ fotoniczny w otwartym PDK, projekt koncepcyjny satelity 3U, symulacja kubitu z torem sterowania i odczytu).
 

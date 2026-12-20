@@ -20,6 +20,8 @@ Układ każdego tematu jest taki sam jak w modułach inżynierskich: *Po co to j
 | M10 | [MEMS i czujniki inteligentne](M10-mems-i-czujniki-inteligentne/) | Mikrosystemy, Czujniki i przetworniki, Systemy nawigacji inercjalnej | ok. 65 h |
 | M11 | [Akceleratory AI w sprzęcie](M11-akceleratory-ai-w-sprzecie/) | Architektury systemów obliczeniowych, Sprzęt dla sztucznej inteligencji, Systemy wbudowane | ok. 61 h |
 | M12 | [Fotonika krzemowa](M12-fotonika-krzemowa/) | Fotonika zintegrowana, Optoelektronika, Systemy światłowodowe | ok. 56 h |
+| M13 | [Elektronika kosmiczna](M13-elektronika-kosmiczna/) | Systemy satelitarne, Elektronika kosmiczna, Niezawodność systemów | ok. 58 h |
+| M14 | [Technika kwantowa](M14-technika-kwantowa/) | Informatyka kwantowa, Technika kwantowa, Kryptografia | ok. 58 h |
 
 ## Kolejność i zależności
 
@@ -64,9 +66,17 @@ graph TD
     B11 --> M12
     B23 --> M12
     M11 -.-> M12
+    B15[15 Energoelektronika] --> M13[M13 Elektronika kosmiczna]
+    B13 --> M13
+    B33[33 Testowanie i niezawodność] --> M13
+    M10 -.-> M13
+    B12 --> M14[M14 Technika kwantowa]
+    B21[21 Procesy losowe i szum] --> M14
+    M04 -.-> M14
+    M12 -.-> M14
 ```
 
-M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta z M01 (estymacja MMSE, detekcja), M05 — z M01 (wykrywanie preambuły) i modułu 13, M06 — z M01 (najmniejsze kwadraty, filtr Kalmana). M04 korzysta z [M02.04](M02-mimo-i-kodowanie/04-szyki-i-ksztaltowanie-wiazki.md) tylko w temacie o szykach (linia przerywana). M07 opiera się na M01 (detekcja, najmniejsze kwadraty, Kalman), a z M02 bierze szyki (temat o kącie przybycia); M08 korzysta z M02 (MIMO, kodowanie), a w temacie o zintegrowanej sensoryce 6G — z radaru FMCW z M07. M09 i M10 korzystają z M01 (detekcja i filtry adaptacyjne w aparaturze medycznej, najmniejsze kwadraty i filtr Kalmana w kalibracji i fuzji czujników). M11 korzysta z M03 (energia przełączania, pamięci, PPA) i M06 (sieci neuronowe od strony algorytmów); M12 bierze z M11 tylko temat o łączach w klastrach AI i obliczeniach analogowych (linia przerywana).
+M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta z M01 (estymacja MMSE, detekcja), M05 — z M01 (wykrywanie preambuły) i modułu 13, M06 — z M01 (najmniejsze kwadraty, filtr Kalmana). M04 korzysta z [M02.04](M02-mimo-i-kodowanie/04-szyki-i-ksztaltowanie-wiazki.md) tylko w temacie o szykach (linia przerywana). M07 opiera się na M01 (detekcja, najmniejsze kwadraty, Kalman), a z M02 bierze szyki (temat o kącie przybycia); M08 korzysta z M02 (MIMO, kodowanie), a w temacie o zintegrowanej sensoryce 6G — z radaru FMCW z M07. M09 i M10 korzystają z M01 (detekcja i filtry adaptacyjne w aparaturze medycznej, najmniejsze kwadraty i filtr Kalmana w kalibracji i fuzji czujników). M11 korzysta z M03 (energia przełączania, pamięci, PPA) i M06 (sieci neuronowe od strony algorytmów); M12 bierze z M11 tylko temat o łączach w klastrach AI i obliczeniach analogowych (linia przerywana). M13 korzysta pomocniczo z M10 (czujniki orientacji, fuzja IMU), a M14 — z M04 (rezonatory i symulacje EM) i M12 (fotonika kwantowa).
 
 ## Wspólne narzędzia
 
@@ -81,4 +91,6 @@ M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta
 - M10: płytka z IMU (akcelerometr, żyroskop, magnetometr) i mikrokontrolerem; biblioteka [AHRS](https://ahrs.readthedocs.io) do porównań filtrów orientacji.
 - M11: PyTorch (opcjonalnie, do kwantyzacji i eksportu modeli), [TensorFlow Lite for Microcontrollers](https://github.com/tensorflow/tflite-micro) i [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN); do symulacji obliczeń analogowych — [aihwkit](https://github.com/IBM/aihwkit).
 - M12: [KLayout](https://www.klayout.de) z [SiEPIC-Tools](https://github.com/SiEPIC/SiEPIC-Tools) i [SiEPIC EBeam PDK](https://github.com/siepic/SiEPIC_EBeam_PDK), biblioteka [gdsfactory](https://github.com/gdsfactory/gdsfactory).
+- M13: [SPENVIS](https://spenvis.oma.be/) (środowisko radiacyjne), dokumenty [CCSDS](https://public.ccsds.org/Pubs/132x0b3.pdf), biblioteka `skyfield` do orbit.
+- M14: numpy/scipy (własne symulatory); opcjonalnie Qiskit lub Cirq oraz scqubits.
 - M06: [python-control](https://python-control.readthedocs.io); opcjonalnie PyTorch do rozszerzeń z sieciami neuronowymi, [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN) do wnioskowania int8 na Cortex-M.

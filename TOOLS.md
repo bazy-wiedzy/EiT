@@ -182,6 +182,16 @@
 | **SiEPIC EBeam PDK** | Otwarty PDK fotoniczny | [GitHub](https://github.com/siepic/SiEPIC_EBeam_PDK) |
 | **gdsfactory** | Projektowanie układów fotonicznych w Pythonie | [GitHub](https://github.com/gdsfactory/gdsfactory) |
 
+## Elektronika kosmiczna i technika kwantowa (ścieżka magisterska, M13–M14)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **SPENVIS** | Dawki, widma LET, trajektorie | [spenvis.oma.be](https://spenvis.oma.be/) |
+| **skyfield** | Przeloty satelitów z elementów TLE | biblioteka Pythona (`pip install skyfield`) |
+| **F Prime** | Szkielet oprogramowania lotnego (NASA JPL) | [dokumentacja](https://fprime.jpl.nasa.gov/devel/docs/reference/system-functional/ccsds-protocol/) |
+| **Qiskit / Cirq** | Obwody kwantowe, symulatory z szumem | biblioteki Pythona (`pip install qiskit`, `pip install cirq`) |
+| **scqubits** | Widma kubitów nadprzewodzących | biblioteka Pythona (`pip install scqubits`) |
+
 ## Obliczenia i analiza danych
 
 | Narzędzie | Do czego |

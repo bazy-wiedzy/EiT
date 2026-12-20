@@ -138,6 +138,9 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [MIT HST.582J Biomedical Signal and Image Processing (2007)](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/) | Przetwarzanie sygnałów i obrazów biomedycznych | M09 |
 | [MIT 6.777J Design and Fabrication of Microelectromechanical Devices (2007)](https://ocw.mit.edu/courses/6-777j-design-and-fabrication-of-microelectromechanical-devices-spring-2007/) | Projektowanie i technologia MEMS | M10 |
 | [MIT 6.5930/1 Hardware Architecture for Deep Learning](https://csg.csail.mit.edu/6.5930/index.html) | Akceleratory sieci neuronowych, przepływy danych, rzadkość | M11 |
+| [MIT 16.851 Satellite Engineering (2003)](https://ocw.mit.edu/courses/16-851-satellite-engineering-fall-2003) | Podsystemy satelity | M13 |
+| [MIT 18.435J Quantum Computation (2003)](https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/) | Algorytmy, korekcja błędów, kryptografia kwantowa | M14 |
+| [J. Preskill — Ph219/CS219 Quantum Computation (Caltech)](https://preskill.caltech.edu/ph219/) | Notatki z informacji kwantowej | M14 |
 | [MIT 6.011 Signals, Systems and Inference (2018)](https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/) | Procesy losowe w układach LTI, widmo mocy, estymacja | 21 |
 | [nand2tetris](https://www.nand2tetris.org/) | Budowa komputera od bramki NAND w górę; darmowe narzędzia i projekty | 05, 17 |
 | [Stanford EE368 Digital Image Processing — materiały wykładowe](https://web.stanford.edu/class/ee368/handouts.html) | Przetwarzanie i kompresja obrazu, wideo | 27 |
@@ -226,6 +229,14 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [SiEPIC EBeam PDK (GitHub)](https://github.com/siepic/SiEPIC_EBeam_PDK) | Otwarty PDK fotoniczny i biblioteka elementów | M12 |
 | [IEEE P802.3dj](https://grouper.ieee.org/groups/802/3/dj/index.html) | Ethernet 800G i 1,6T z torami 200 Gb/s | M12 |
 | [W. Clements i in. — Optimal design for universal multiport interferometers (arXiv)](https://arxiv.org/pdf/1603.08788) | Siatki MZI | M12 |
+| [NASA — State-of-the-Art of Small Spacecraft Technology](https://www.nasa.gov/smallsat-institute/sst-soa) | Przegląd techniki małych satelitów | M13 |
+| [K. LaBel — Space Radiation Effects on Electronics (NASA, PDF)](https://radhome.gsfc.nasa.gov/radhome/papers/mrs04_label.pdf) | Efekty radiacyjne w elektronice | M13 |
+| [SPENVIS (ESA)](https://spenvis.oma.be/) | Modele środowiska kosmicznego | M13 |
+| [CCSDS 132.0-B-3 — TM Space Data Link Protocol (PDF)](https://public.ccsds.org/Pubs/132x0b3.pdf) | Protokoły łączności satelitarnej | M13 |
+| [P. Krantz i in. — A Quantum Engineer's Guide to Superconducting Qubits (arXiv)](https://arxiv.org/abs/1904.06560) | Kubity nadprzewodzące od strony inżyniera | M14 |
+| [A. Blais i in. — Circuit Quantum Electrodynamics (arXiv)](https://arxiv.org/abs/2005.12667) | cQED i odczyt dyspersyjny | M14 |
+| [Google Quantum AI — Quantum error correction below the surface code threshold (arXiv)](https://arxiv.org/abs/2408.13687) | Korekcja błędów w praktyce | M14 |
+| [NIST FIPS 203 — ML-KEM (PDF)](https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.203.pdf) | Kryptografia postkwantowa | M14 |
 
 ## Książki płatne (warto znać, do biblioteki)
 
@@ -297,6 +308,9 @@ Podane z tytułem i autorem — to klasyka, do której odwołuje się większoś
 - J. Hennessy, D. Patterson — *Computer Architecture: A Quantitative Approach* (architektura komputerów, DSA)
 - L. Chrostowski, M. Hochberg — *Silicon Photonics Design: From Devices to Systems* (fotonika krzemowa)
 - G. Reed, A. Knights — *Silicon Photonics: An Introduction* (fotonika krzemowa)
+- J. Wertz, D. Everett, J. Puschell (red.) — *Space Mission Engineering: The New SMAD* (projektowanie misji kosmicznych)
+- F. L. Markley, J. Crassidis — *Fundamentals of Spacecraft Attitude Determination and Control* (ADCS)
+- M. Nielsen, I. Chuang — *Quantum Computation and Quantum Information* (informacja kwantowa)
 - M. Rice — *Digital Communications: A Discrete-Time Approach* (synchronizacja, odbiorniki SDR)
 - S. Skogestad, I. Postlethwaite — *Multivariable Feedback Control* (sterowanie odporne)
 - F. Borrelli, A. Bemporad, M. Morari — *Predictive Control for Linear and Hybrid Systems* (MPC)
