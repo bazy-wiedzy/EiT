@@ -90,6 +90,8 @@ Osobny katalog [masters/](masters/) zawiera moduły na poziomie studiów drugieg
 | M08 | [Sieci nowej generacji: 5G i 6G](masters/M08-sieci-5g-i-6g/) (NR, 5GC, slicing, Open RAN, DWDM, TSN, IMT-2030, RIS, ISAC, NTN) |
 | M09 | [Aparatura biomedyczna](masters/M09-aparatura-biomedyczna/) (biopotencjały, wzmacniacz EKG, QRS i HRV, EEG/EMG, SpO2, ciśnienie, USG, IEC 60601) |
 | M10 | [MEMS i czujniki inteligentne](masters/M10-mems-i-czujniki-inteligentne/) (akcelerometr, żyroskop, ciśnienie, mikrofon, kalibracja, Allan, fuzja IMU, TinyML) |
+| M11 | [Akceleratory AI w sprzęcie](masters/M11-akceleratory-ai-w-sprzecie/) (roofline, kwantyzacja, tablice systoliczne, przepływ danych, GPU, FPGA i TinyML, obliczenia w pamięci, LLM) |
+| M12 | [Fotonika krzemowa](masters/M12-fotonika-krzemowa/) (falowody SOI, sprzęgacze, pierścienie, modulatory, Ge-PD, budżet łącza, CPO, siatki MZI) |
 
 ---
 

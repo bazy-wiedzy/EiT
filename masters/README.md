@@ -18,6 +18,8 @@ Układ każdego tematu jest taki sam jak w modułach inżynierskich: *Po co to j
 | M08 | [Sieci nowej generacji: 5G i 6G](M08-sieci-5g-i-6g/) | Systemy komórkowe 5G, Sieci programowalne, Sieci przyszłości | ok. 70 h |
 | M09 | [Aparatura biomedyczna](M09-aparatura-biomedyczna/) | Aparatura medyczna, Elektronika medyczna, Przetwarzanie sygnałów biomedycznych | ok. 65 h |
 | M10 | [MEMS i czujniki inteligentne](M10-mems-i-czujniki-inteligentne/) | Mikrosystemy, Czujniki i przetworniki, Systemy nawigacji inercjalnej | ok. 65 h |
+| M11 | [Akceleratory AI w sprzęcie](M11-akceleratory-ai-w-sprzecie/) | Architektury systemów obliczeniowych, Sprzęt dla sztucznej inteligencji, Systemy wbudowane | ok. 61 h |
+| M12 | [Fotonika krzemowa](M12-fotonika-krzemowa/) | Fotonika zintegrowana, Optoelektronika, Systemy światłowodowe | ok. 56 h |
 
 ## Kolejność i zależności
 
@@ -54,9 +56,17 @@ graph TD
     B23 --> M10[M10 MEMS i czujniki]
     B04 --> M10
     M01 --> M10
+    B05[05 Technika cyfrowa] --> M11[M11 Akceleratory AI]
+    B17 --> M11
+    M03 --> M11
+    M06 --> M11
+    B22[22 Optoelektronika] --> M12[M12 Fotonika krzemowa]
+    B11 --> M12
+    B23 --> M12
+    M11 -.-> M12
 ```
 
-M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta z M01 (estymacja MMSE, detekcja), M05 — z M01 (wykrywanie preambuły) i modułu 13, M06 — z M01 (najmniejsze kwadraty, filtr Kalmana). M04 korzysta z [M02.04](M02-mimo-i-kodowanie/04-szyki-i-ksztaltowanie-wiazki.md) tylko w temacie o szykach (linia przerywana). M07 opiera się na M01 (detekcja, najmniejsze kwadraty, Kalman), a z M02 bierze szyki (temat o kącie przybycia); M08 korzysta z M02 (MIMO, kodowanie), a w temacie o zintegrowanej sensoryce 6G — z radaru FMCW z M07. M09 i M10 korzystają z M01 (detekcja i filtry adaptacyjne w aparaturze medycznej, najmniejsze kwadraty i filtr Kalmana w kalibracji i fuzji czujników).
+M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta z M01 (estymacja MMSE, detekcja), M05 — z M01 (wykrywanie preambuły) i modułu 13, M06 — z M01 (najmniejsze kwadraty, filtr Kalmana). M04 korzysta z [M02.04](M02-mimo-i-kodowanie/04-szyki-i-ksztaltowanie-wiazki.md) tylko w temacie o szykach (linia przerywana). M07 opiera się na M01 (detekcja, najmniejsze kwadraty, Kalman), a z M02 bierze szyki (temat o kącie przybycia); M08 korzysta z M02 (MIMO, kodowanie), a w temacie o zintegrowanej sensoryce 6G — z radaru FMCW z M07. M09 i M10 korzystają z M01 (detekcja i filtry adaptacyjne w aparaturze medycznej, najmniejsze kwadraty i filtr Kalmana w kalibracji i fuzji czujników). M11 korzysta z M03 (energia przełączania, pamięci, PPA) i M06 (sieci neuronowe od strony algorytmów); M12 bierze z M11 tylko temat o łączach w klastrach AI i obliczeniach analogowych (linia przerywana).
 
 ## Wspólne narzędzia
 
@@ -69,4 +79,6 @@ M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta
 - M08: otwarty rdzeń 5G [Open5GS](https://open5gs.org) i stacja [srsRAN Project](https://docs.srsran.com/projects/project) (tryb symulowany ZeroMQ lub z USRP).
 - M09: zapisy sygnałów fizjologicznych z [PhysioNet](https://physionet.org/) (pakiet `wfdb`); do projektu — układ AFE do EKG i moduł optyczny PPG zasilane bateryjnie.
 - M10: płytka z IMU (akcelerometr, żyroskop, magnetometr) i mikrokontrolerem; biblioteka [AHRS](https://ahrs.readthedocs.io) do porównań filtrów orientacji.
+- M11: PyTorch (opcjonalnie, do kwantyzacji i eksportu modeli), [TensorFlow Lite for Microcontrollers](https://github.com/tensorflow/tflite-micro) i [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN); do symulacji obliczeń analogowych — [aihwkit](https://github.com/IBM/aihwkit).
+- M12: [KLayout](https://www.klayout.de) z [SiEPIC-Tools](https://github.com/SiEPIC/SiEPIC-Tools) i [SiEPIC EBeam PDK](https://github.com/siepic/SiEPIC_EBeam_PDK), biblioteka [gdsfactory](https://github.com/gdsfactory/gdsfactory).
 - M06: [python-control](https://python-control.readthedocs.io); opcjonalnie PyTorch do rozszerzeń z sieciami neuronowymi, [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN) do wnioskowania int8 na Cortex-M.

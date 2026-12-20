@@ -137,6 +137,7 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [MIT RES.LL-003 Build a Small Radar System (2011)](https://ocw.mit.edu/courses/res-ll-003-build-a-small-radar-system-capable-of-sensing-range-doppler-and-synthetic-aperture-radar-imaging-january-iap-2011/) | Budowa radaru FMCW | M07 |
 | [MIT HST.582J Biomedical Signal and Image Processing (2007)](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/) | Przetwarzanie sygnałów i obrazów biomedycznych | M09 |
 | [MIT 6.777J Design and Fabrication of Microelectromechanical Devices (2007)](https://ocw.mit.edu/courses/6-777j-design-and-fabrication-of-microelectromechanical-devices-spring-2007/) | Projektowanie i technologia MEMS | M10 |
+| [MIT 6.5930/1 Hardware Architecture for Deep Learning](https://csg.csail.mit.edu/6.5930/index.html) | Akceleratory sieci neuronowych, przepływy danych, rzadkość | M11 |
 | [MIT 6.011 Signals, Systems and Inference (2018)](https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/) | Procesy losowe w układach LTI, widmo mocy, estymacja | 21 |
 | [nand2tetris](https://www.nand2tetris.org/) | Budowa komputera od bramki NAND w górę; darmowe narzędzia i projekty | 05, 17 |
 | [Stanford EE368 Digital Image Processing — materiały wykładowe](https://web.stanford.edu/class/ee368/handouts.html) | Przetwarzanie i kompresja obrazu, wideo | 27 |
@@ -216,6 +217,15 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [NASA — Fault Tree Handbook (PDF)](https://extapps.ksc.nasa.gov/reliability/Documents/Fault_Tree_Handbook_with_Aerospace_Applications_August_2002.pdf) | Drzewa uszkodzeń | 33 |
 | [TI SCTA028 — wprowadzenie do IEEE 1149.1 (PDF)](https://ti.com/lit/an/scta028/scta028.pdf) | Boundary scan | 33 |
 | [Automotive Electronics Council — dokumenty AEC-Q](http://www.aecouncil.com/) | Kwalifikacja elementów | 31, 33 |
+| [V. Sze i in. — Efficient Processing of Deep Neural Networks: A Tutorial and Survey (arXiv)](https://arxiv.org/abs/1703.09039) | Przegląd akceleratorów DNN | M11 |
+| [S. Williams, A. Waterman, D. Patterson — Roofline (raport UCB, PDF)](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/EECS-2008-134.pdf) | Model roofline | M11 |
+| [N. Jouppi i in. — In-Datacenter Performance Analysis of a TPU (arXiv)](https://arxiv.org/abs/1704.04760) | Tablica systoliczna w praktyce | M11 |
+| [A. Gholami i in. — A Survey of Quantization Methods (arXiv)](https://arxiv.org/abs/2103.13630) | Kwantyzacja sieci neuronowych | M11 |
+| [MLCommons — MLPerf](https://mlcommons.org/) | Wyniki wydajności sprzętu AI | M11 |
+| [D. Thomson i in. — Roadmap on silicon photonics (PDF)](https://optoelectronics.ece.ucsb.edu/sites/default/files/2017-06/Thomson16jo.pdf) | Przegląd fotoniki krzemowej | M12 |
+| [SiEPIC EBeam PDK (GitHub)](https://github.com/siepic/SiEPIC_EBeam_PDK) | Otwarty PDK fotoniczny i biblioteka elementów | M12 |
+| [IEEE P802.3dj](https://grouper.ieee.org/groups/802/3/dj/index.html) | Ethernet 800G i 1,6T z torami 200 Gb/s | M12 |
+| [W. Clements i in. — Optimal design for universal multiport interferometers (arXiv)](https://arxiv.org/pdf/1603.08788) | Siatki MZI | M12 |
 
 ## Książki płatne (warto znać, do biblioteki)
 
@@ -283,6 +293,10 @@ Podane z tytułem i autorem — to klasyka, do której odwołuje się większoś
 - C. A. Balanis — *Antenna Theory: Analysis and Design* (anteny i szyki)
 - A. Taflove, S. Hagness — *Computational Electrodynamics: The FDTD Method* (FDTD)
 - R. F. Harrington — *Field Computation by Moment Methods* (metoda momentów)
+- V. Sze, Y.-H. Chen, T.-J. Yang, J. Emer — *Efficient Processing of Deep Neural Networks* (akceleratory AI)
+- J. Hennessy, D. Patterson — *Computer Architecture: A Quantitative Approach* (architektura komputerów, DSA)
+- L. Chrostowski, M. Hochberg — *Silicon Photonics Design: From Devices to Systems* (fotonika krzemowa)
+- G. Reed, A. Knights — *Silicon Photonics: An Introduction* (fotonika krzemowa)
 - M. Rice — *Digital Communications: A Discrete-Time Approach* (synchronizacja, odbiorniki SDR)
 - S. Skogestad, I. Postlethwaite — *Multivariable Feedback Control* (sterowanie odporne)
 - F. Borrelli, A. Bemporad, M. Morari — *Predictive Control for Linear and Hybrid Systems* (MPC)

@@ -171,6 +171,17 @@
 | **AHRS** (Python) | Filtry orientacji (Madgwick, Mahony, EKF) do porównań | [ahrs.readthedocs.io](https://ahrs.readthedocs.io) |
 | **TensorFlow Lite for Microcontrollers** | Wnioskowanie sieci neuronowych na mikrokontrolerach | [GitHub](https://github.com/tensorflow/tflite-micro) |
 
+## Akceleratory AI i fotonika krzemowa (ścieżka magisterska, M11–M12)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **PyTorch** | Trening, kwantyzacja i eksport modeli do akceleratorów | [pytorch.org](https://pytorch.org) |
+| **CMSIS-NN** | Jądra int8 dla Cortex-M | [GitHub](https://github.com/ARM-software/CMSIS-NN) |
+| **aihwkit** | Symulacja obliczeń analogowych w pamięci | [GitHub](https://github.com/IBM/aihwkit) |
+| **KLayout + SiEPIC-Tools** | Topografia, weryfikacja i symulacja obwodów fotonicznych | [GitHub](https://github.com/SiEPIC/SiEPIC-Tools) |
+| **SiEPIC EBeam PDK** | Otwarty PDK fotoniczny | [GitHub](https://github.com/siepic/SiEPIC_EBeam_PDK) |
+| **gdsfactory** | Projektowanie układów fotonicznych w Pythonie | [GitHub](https://github.com/gdsfactory/gdsfactory) |
+
 ## Obliczenia i analiza danych
 
 | Narzędzie | Do czego |
