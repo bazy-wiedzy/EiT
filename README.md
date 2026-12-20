@@ -81,6 +81,8 @@ Osobny katalog [masters/](masters/) zawiera moduły na poziomie studiów drugieg
 | M04 | [Technika mikrofalowa, szyki antenowe i numeryczne metody pola](masters/M04-mikrofale-anteny-metody-pola/) (filtry, wzmacniacz, szyki, FDTD, MoM) |
 | M05 | [Radio programowalne (SDR) w praktyce](masters/M05-sdr-w-praktyce/) (I/Q, GNU Radio, synchronizacja, odbiornik QPSK i OFDM, ADS-B) |
 | M06 | [Sterowanie zaawansowane i uczenie maszynowe](masters/M06-sterowanie-zaawansowane-i-uczenie-maszynowe/) (LQR/LQG, MPC, H∞, nieliniowe, identyfikacja, sieci neuronowe, RL, int8) |
+| M07 | [Radiolokacja i radionawigacja](masters/M07-radiolokacja-i-radionawigacja/) (równanie radarowe, kompresja impulsu, FMCW, CFAR, MIMO, GNSS) |
+| M08 | [Sieci nowej generacji: 5G i 6G](masters/M08-sieci-5g-i-6g/) (NR, 5GC, slicing, Open RAN, DWDM, TSN, IMT-2030, RIS, ISAC, NTN) |
 
 ---
 

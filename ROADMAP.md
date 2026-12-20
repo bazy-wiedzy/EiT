@@ -160,6 +160,8 @@ Po module 18 (lub równolegle z ostatnimi modułami) można przejść do moduł�
 | M04 Technika mikrofalowa, szyki antenowe i metody pola | 11, 12, 20, M02.04 | 60–90 |
 | M05 Radio programowalne (SDR) w praktyce | 07, 12, 13, M01.01 | 60–90 |
 | M06 Sterowanie zaawansowane i uczenie maszynowe | 10, 20, M01 | 70–100 |
+| M07 Radiolokacja i radionawigacja | 07, 11, 12, M01 | 60–90 |
+| M08 Sieci nowej generacji: 5G i 6G | 13, 14, M02 | 60–90 |
 
-Dla rytmu 16–20 h tygodniowo każdy moduł to ok. 4–6 tygodni; najlepiej zakończyć go projektem modułowym (np. tracker z fuzją czujników, symulator łącza MIMO z LDPC, układ zgłoszony do Tiny Tapeout, front-end 2,4 GHz zmierzony analizatorem wektorowym, własny modem na ADALM-Pluto, regulator i klasyfikator usterek na mikrokontrolerze).
+Dla rytmu 16–20 h tygodniowo każdy moduł to ok. 4–6 tygodni; najlepiej zakończyć go projektem modułowym (np. tracker z fuzją czujników, symulator łącza MIMO z LDPC, układ zgłoszony do Tiny Tapeout, front-end 2,4 GHz zmierzony analizatorem wektorowym, własny modem na ADALM-Pluto, regulator i klasyfikator usterek na mikrokontrolerze, radar FMCW lub odbiornik GNSS z SDR, laboratoryjna sieć 5G na otwartym oprogramowaniu).
 

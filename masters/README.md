@@ -14,6 +14,8 @@ Układ każdego tematu jest taki sam jak w modułach inżynierskich: *Po co to j
 | M04 | [Technika mikrofalowa, szyki antenowe i numeryczne metody pola](M04-mikrofale-anteny-metody-pola/) | Technika mikrofalowa, Anteny i propagacja, Metody numeryczne elektromagnetyzmu | ok. 75 h |
 | M05 | [Radio programowalne (SDR) w praktyce](M05-sdr-w-praktyce/) | Radiokomunikacja, Systemy radiowe definiowane programowo | ok. 75 h |
 | M06 | [Sterowanie zaawansowane i uczenie maszynowe](M06-sterowanie-zaawansowane-i-uczenie-maszynowe/) | Sterowanie optymalne i odporne, Identyfikacja, Uczenie maszynowe | ok. 75 h |
+| M07 | [Radiolokacja i radionawigacja](M07-radiolokacja-i-radionawigacja/) | Technika radarowa, Radionawigacja, Systemy nawigacji satelitarnej | ok. 75 h |
+| M08 | [Sieci nowej generacji: 5G i 6G](M08-sieci-5g-i-6g/) | Systemy komórkowe 5G, Sieci programowalne, Sieci przyszłości | ok. 70 h |
 
 ## Kolejność i zależności
 
@@ -36,9 +38,17 @@ graph TD
     B10 --> M06[M06 Sterowanie i uczenie maszynowe]
     B20 --> M06
     M01 --> M06
+    B07[07 CPS / DSP] --> M07[M07 Radiolokacja i radionawigacja]
+    M01 --> M07
+    B11 --> M07
+    M02 -.-> M07
+    B14[14 Sieci] --> M08[M08 Sieci 5G i 6G]
+    B13 --> M08
+    M02 --> M08
+    M07 -.-> M08
 ```
 
-M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta z M01 (estymacja MMSE, detekcja), M05 — z M01 (wykrywanie preambuły) i modułu 13, M06 — z M01 (najmniejsze kwadraty, filtr Kalmana). M04 korzysta z [M02.04](M02-mimo-i-kodowanie/04-szyki-i-ksztaltowanie-wiazki.md) tylko w temacie o szykach (linia przerywana).
+M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta z M01 (estymacja MMSE, detekcja), M05 — z M01 (wykrywanie preambuły) i modułu 13, M06 — z M01 (najmniejsze kwadraty, filtr Kalmana). M04 korzysta z [M02.04](M02-mimo-i-kodowanie/04-szyki-i-ksztaltowanie-wiazki.md) tylko w temacie o szykach (linia przerywana). M07 opiera się na M01 (detekcja, najmniejsze kwadraty, Kalman), a z M02 bierze szyki (temat o kącie przybycia); M08 korzysta z M02 (MIMO, kodowanie), a w temacie o zintegrowanej sensoryce 6G — z radaru FMCW z M07.
 
 ## Wspólne narzędzia
 
@@ -47,4 +57,6 @@ M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta
 - M03: kontener [IIC-OSIC-TOOLS](https://github.com/iic-jku/IIC-OSIC-TOOLS) z otwartymi narzędziami i PDK (xschem, ngspice, Magic, KLayout, Netgen, LibreLane, OpenROAD).
 - M04: symulator FDTD [openEMS](https://openems.de), [scikit-rf](https://scikit-rf.readthedocs.io); do pomiarów — tani analizator wektorowy (np. NanoVNA).
 - M05: [GNU Radio](https://wiki.gnuradio.org/index.php?title=GRC), biblioteki `pyadi-iio` (ADALM-Pluto) i `pyrtlsdr` (RTL-SDR); sprzęt: RTL-SDR (odbiór) lub ADALM-Pluto (nadawanie w pętli kablowej).
+- M07: opcjonalnie RTL-SDR z aktywną anteną GPS (nagranie sygnałów GNSS), płytka radaru mmWave z dostępem do surowych danych lub radar FMCW 2,4 GHz z modułów; otwarty odbiornik [GNSS-SDR](https://gnss-sdr.org).
+- M08: otwarty rdzeń 5G [Open5GS](https://open5gs.org) i stacja [srsRAN Project](https://docs.srsran.com/projects/project) (tryb symulowany ZeroMQ lub z USRP).
 - M06: [python-control](https://python-control.readthedocs.io); opcjonalnie PyTorch do rozszerzeń z sieciami neuronowymi, [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN) do wnioskowania int8 na Cortex-M.

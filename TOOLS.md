@@ -121,6 +121,14 @@
 | **SimpleFOC** | Otwarta biblioteka FOC dla BLDC i silników krokowych (Arduino, PlatformIO) | [docs.simplefoc.com](https://docs.simplefoc.com/) |
 | **scipy / numpy** | Symulacja modeli silników i pętli regulacji (w ćwiczeniach) | — |
 
+## Radiolokacja, GNSS i sieci 5G (ścieżka magisterska, M07–M08)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **GNSS-SDR** | Programowy odbiornik GNSS (akwizycja, śledzenie, pozycja) z nagrań SDR | [gnss-sdr.org](https://gnss-sdr.org) |
+| **Open5GS** | Otwarty rdzeń 5G (AMF, SMF, UPF…) | [open5gs.org](https://open5gs.org) |
+| **srsRAN Project** | Otwarta stacja bazowa 5G (CU/DU), tryb symulowany ZeroMQ | [docs.srsran.com](https://docs.srsran.com/projects/project) |
+
 ## Obliczenia i analiza danych
 
 | Narzędzie | Do czego |

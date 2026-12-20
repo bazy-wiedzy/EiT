@@ -67,6 +67,8 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [R. S. Sutton, A. G. Barto — Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book.html) | Uczenie ze wzmocnieniem | M06 |
 | [I. Goodfellow, Y. Bengio, A. Courville — Deep Learning](https://www.deeplearningbook.org) | Sieci neuronowe — podstawy teoretyczne | M06 |
 | [Dive into Deep Learning](https://d2l.ai) | Interaktywna książka z kodem: od regresji do sieci głębokich | M06 |
+| [ESA — GNSS Data Processing, Vol. I (TM-23/1, PDF)](https://gssc.esa.int/navipedia/GNSS_Book/ESA_GNSS-Book_TM-23_Vol_I.pdf) | Nawigacja satelitarna: sygnały, pomiary, pozycjonowanie | M07 |
+| [L. Peterson, O. Sunay — 5G Mobile Networks: A Systems Approach](https://5g.systemsapproach.org) | Architektura 5G, RAN, rdzeń, dezagregacja | M08 |
 | [Analog Devices — The Data Conversion Handbook (W. Kester)](https://www.analog.com/en/resources/technical-books/data-conversion-handbook.html) | Przetworniki A/C i C/A: podstawy, architektury, testowanie, współpraca, zegary | 25 |
 | [D. Banerjee — PLL Performance, Simulation, and Design (Texas Instruments, PDF)](https://www.ti.com/lit/ml/snaa106c/snaa106c.pdf) | Pętle PLL i syntezatory częstotliwości | 25 |
 | [FreeRTOS Kernel Book (GitHub)](https://github.com/FreeRTOS/FreeRTOS-Kernel-Book) | Oficjalny podręcznik FreeRTOS | 26 |
@@ -123,6 +125,8 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [MIT 16.323 Principles of Optimal Control (2008)](https://ocw.mit.edu/courses/16-323-principles-of-optimal-control-spring-2008/) | LQR, LQG, programowanie dynamiczne | M06 |
 | [MIT 6.241J Dynamic Systems and Control (2011)](https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/) | Normy, odporność, stabilność w sensie Lapunowa | M06 |
 | [MIT 6.036 Introduction to Machine Learning (2020)](https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/) | Podstawy uczenia maszynowego | M06 |
+| [MIT RES.LL-001 Introduction to Radar Systems (2007)](https://ocw.mit.edu/courses/res-ll-001-introduction-to-radar-systems-spring-2007/) | Radiolokacja: równanie radarowe, detekcja, Doppler, śledzenie | M07 |
+| [MIT RES.LL-003 Build a Small Radar System (2011)](https://ocw.mit.edu/courses/res-ll-003-build-a-small-radar-system-capable-of-sensing-range-doppler-and-synthetic-aperture-radar-imaging-january-iap-2011/) | Budowa radaru FMCW | M07 |
 | [MIT 6.011 Signals, Systems and Inference (2018)](https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/) | Procesy losowe w układach LTI, widmo mocy, estymacja | 21 |
 | [nand2tetris](https://www.nand2tetris.org/) | Budowa komputera od bramki NAND w górę; darmowe narzędzia i projekty | 05, 17 |
 | [Stanford EE368 Digital Image Processing — materiały wykładowe](https://web.stanford.edu/class/ee368/handouts.html) | Przetwarzanie i kompresja obrazu, wideo | 27 |
@@ -162,6 +166,13 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [Linux Foundation — Real-Time Linux: cyclictest](https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/cyclictest/start) | Pomiar opóźnień Linuksa czasu rzeczywistego | 26 |
 | [ITU-T T.81 — specyfikacja JPEG (PDF)](https://www.w3.org/Graphics/JPEG/itu-t81.pdf) | Kompresja JPEG | 27 |
 | [ITU-T H.222.0 — systemy MPEG-2 (strumień transportowy)](https://www.itu.int/rec/T-REC-H.222.0/en) | MPEG-TS | 27 |
+| [TI — The fundamentals of millimeter wave radar sensors (PDF)](https://www.ti.com/lit/pdf/spyy005) | Radar FMCW | M07 |
+| [ESA Navipedia](https://gssc.esa.int/navipedia/index.php/Main_Page) | Encyklopedia GNSS | M07 |
+| [GPS.gov — Interface Control Documents](https://www.gps.gov/technical/icwg/) | Specyfikacje sygnałów GPS | M07 |
+| [ITU-R M.2160 — IMT-2030 Framework](https://www.itu.int/rec/R-REC-M.2160-0-202311-I/en) | Ramy i scenariusze 6G | M08 |
+| [3GPP — Rel-20 Planning and Progress](https://www.3gpp.org/news-events/3gpp-news/sa-rel20) | 5G-Advanced i badania 6G w 3GPP | M08 |
+| [IEEE 802.1 TSN Task Group](https://1.ieee802.org/tsn/) | Standardy TSN | M08 |
+| [ITU-T G.694.1 — siatka DWDM](https://handle.itu.int/11.1002/1000/14498) | Siatki częstotliwości DWDM | M08 |
 | [NIST SP 800-57 Part 1 Rev. 5 — zarządzanie kluczami](https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final) | Siła i cykl życia kluczy | 28 |
 | [RFC 9846 — TLS 1.3](https://www.rfc-editor.org/rfc/rfc9846.html) | Specyfikacja TLS 1.3 | 28 |
 | [MCUboot](https://docs.mcuboot.com/) i [Trusted Firmware-M](https://trustedfirmware-m.readthedocs.io/) | Bezpieczny rozruch mikrokontrolerów | 28 |
@@ -209,6 +220,9 @@ Podane z tytułem i autorem — to klasyka, do której odwołuje się większoś
 - R. C. Gonzalez, R. E. Woods — *Digital Image Processing* (przetwarzanie obrazu)
 - I. E. Richardson — *The H.264 Advanced Video Compression Standard* (kompresja wideo)
 - J.-P. Aumasson — *Serious Cryptography* (kryptografia)
+- M. A. Richards — *Fundamentals of Radar Signal Processing* (przetwarzanie sygnałów radarowych)
+- P. D. Groves — *Principles of GNSS, Inertial, and Multisensor Integrated Navigation Systems* (nawigacja)
+- E. Dahlman, S. Parkvall, J. Sköld — *5G NR: The Next Generation Wireless Access Technology* (5G NR)
 - S. Mangard, E. Oswald, T. Popp — *Power Analysis Attacks* (kanały boczne)
 - N. Mohan — *Electric Machines and Drives: A First Course* (napędy)
 - R. Krishnan — *Permanent Magnet Synchronous and Brushless DC Motor Drives* (PMSM i BLDC)
