@@ -162,6 +162,8 @@ Po module 18 (lub równolegle z ostatnimi modułami) można przejść do moduł�
 | M06 Sterowanie zaawansowane i uczenie maszynowe | 10, 20, M01 | 70–100 |
 | M07 Radiolokacja i radionawigacja | 07, 11, 12, M01 | 60–90 |
 | M08 Sieci nowej generacji: 5G i 6G | 13, 14, M02 | 60–90 |
+| M09 Aparatura biomedyczna | 04, 07, 08, M01 | 55–80 |
+| M10 MEMS i czujniki inteligentne | 04, 09, 21, 23, M01 | 55–80 |
 
-Dla rytmu 16–20 h tygodniowo każdy moduł to ok. 4–6 tygodni; najlepiej zakończyć go projektem modułowym (np. tracker z fuzją czujników, symulator łącza MIMO z LDPC, układ zgłoszony do Tiny Tapeout, front-end 2,4 GHz zmierzony analizatorem wektorowym, własny modem na ADALM-Pluto, regulator i klasyfikator usterek na mikrokontrolerze, radar FMCW lub odbiornik GNSS z SDR, laboratoryjna sieć 5G na otwartym oprogramowaniu).
+Dla rytmu 16–20 h tygodniowo każdy moduł to ok. 4–6 tygodni; najlepiej zakończyć go projektem modułowym (np. tracker z fuzją czujników, symulator łącza MIMO z LDPC, układ zgłoszony do Tiny Tapeout, front-end 2,4 GHz zmierzony analizatorem wektorowym, własny modem na ADALM-Pluto, regulator i klasyfikator usterek na mikrokontrolerze, radar FMCW lub odbiornik GNSS z SDR, laboratoryjna sieć 5G na otwartym oprogramowaniu, monitor EKG i PPG na baterii, moduł orientacji z IMU).
 

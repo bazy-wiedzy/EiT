@@ -83,6 +83,8 @@ Osobny katalog [masters/](masters/) zawiera moduły na poziomie studiów drugieg
 | M06 | [Sterowanie zaawansowane i uczenie maszynowe](masters/M06-sterowanie-zaawansowane-i-uczenie-maszynowe/) (LQR/LQG, MPC, H∞, nieliniowe, identyfikacja, sieci neuronowe, RL, int8) |
 | M07 | [Radiolokacja i radionawigacja](masters/M07-radiolokacja-i-radionawigacja/) (równanie radarowe, kompresja impulsu, FMCW, CFAR, MIMO, GNSS) |
 | M08 | [Sieci nowej generacji: 5G i 6G](masters/M08-sieci-5g-i-6g/) (NR, 5GC, slicing, Open RAN, DWDM, TSN, IMT-2030, RIS, ISAC, NTN) |
+| M09 | [Aparatura biomedyczna](masters/M09-aparatura-biomedyczna/) (biopotencjały, wzmacniacz EKG, QRS i HRV, EEG/EMG, SpO2, ciśnienie, USG, IEC 60601) |
+| M10 | [MEMS i czujniki inteligentne](masters/M10-mems-i-czujniki-inteligentne/) (akcelerometr, żyroskop, ciśnienie, mikrofon, kalibracja, Allan, fuzja IMU, TinyML) |
 
 ---
 

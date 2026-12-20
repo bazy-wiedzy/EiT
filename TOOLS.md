@@ -129,6 +129,14 @@
 | **Open5GS** | Otwarty rdzeń 5G (AMF, SMF, UPF…) | [open5gs.org](https://open5gs.org) |
 | **srsRAN Project** | Otwarta stacja bazowa 5G (CU/DU), tryb symulowany ZeroMQ | [docs.srsran.com](https://docs.srsran.com/projects/project) |
 
+## Aparatura biomedyczna i czujniki (ścieżka magisterska, M09–M10)
+
+| Narzędzie | Do czego | Gdzie |
+|---|---|---|
+| **wfdb** (Python) | Odczyt zapisów i adnotacji z baz PhysioNet | [PhysioNet](https://physionet.org/) |
+| **AHRS** (Python) | Filtry orientacji (Madgwick, Mahony, EKF) do porównań | [ahrs.readthedocs.io](https://ahrs.readthedocs.io) |
+| **TensorFlow Lite for Microcontrollers** | Wnioskowanie sieci neuronowych na mikrokontrolerach | [GitHub](https://github.com/tensorflow/tflite-micro) |
+
 ## Obliczenia i analiza danych
 
 | Narzędzie | Do czego |

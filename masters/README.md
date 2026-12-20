@@ -16,6 +16,8 @@ Układ każdego tematu jest taki sam jak w modułach inżynierskich: *Po co to j
 | M06 | [Sterowanie zaawansowane i uczenie maszynowe](M06-sterowanie-zaawansowane-i-uczenie-maszynowe/) | Sterowanie optymalne i odporne, Identyfikacja, Uczenie maszynowe | ok. 75 h |
 | M07 | [Radiolokacja i radionawigacja](M07-radiolokacja-i-radionawigacja/) | Technika radarowa, Radionawigacja, Systemy nawigacji satelitarnej | ok. 75 h |
 | M08 | [Sieci nowej generacji: 5G i 6G](M08-sieci-5g-i-6g/) | Systemy komórkowe 5G, Sieci programowalne, Sieci przyszłości | ok. 70 h |
+| M09 | [Aparatura biomedyczna](M09-aparatura-biomedyczna/) | Aparatura medyczna, Elektronika medyczna, Przetwarzanie sygnałów biomedycznych | ok. 65 h |
+| M10 | [MEMS i czujniki inteligentne](M10-mems-i-czujniki-inteligentne/) | Mikrosystemy, Czujniki i przetworniki, Systemy nawigacji inercjalnej | ok. 65 h |
 
 ## Kolejność i zależności
 
@@ -46,9 +48,15 @@ graph TD
     B13 --> M08
     M02 --> M08
     M07 -.-> M08
+    B04 --> M09[M09 Aparatura biomedyczna]
+    B07 --> M09
+    M01 --> M09
+    B23 --> M10[M10 MEMS i czujniki]
+    B04 --> M10
+    M01 --> M10
 ```
 
-M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta z M01 (estymacja MMSE, detekcja), M05 — z M01 (wykrywanie preambuły) i modułu 13, M06 — z M01 (najmniejsze kwadraty, filtr Kalmana). M04 korzysta z [M02.04](M02-mimo-i-kodowanie/04-szyki-i-ksztaltowanie-wiazki.md) tylko w temacie o szykach (linia przerywana). M07 opiera się na M01 (detekcja, najmniejsze kwadraty, Kalman), a z M02 bierze szyki (temat o kącie przybycia); M08 korzysta z M02 (MIMO, kodowanie), a w temacie o zintegrowanej sensoryce 6G — z radaru FMCW z M07.
+M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta z M01 (estymacja MMSE, detekcja), M05 — z M01 (wykrywanie preambuły) i modułu 13, M06 — z M01 (najmniejsze kwadraty, filtr Kalmana). M04 korzysta z [M02.04](M02-mimo-i-kodowanie/04-szyki-i-ksztaltowanie-wiazki.md) tylko w temacie o szykach (linia przerywana). M07 opiera się na M01 (detekcja, najmniejsze kwadraty, Kalman), a z M02 bierze szyki (temat o kącie przybycia); M08 korzysta z M02 (MIMO, kodowanie), a w temacie o zintegrowanej sensoryce 6G — z radaru FMCW z M07. M09 i M10 korzystają z M01 (detekcja i filtry adaptacyjne w aparaturze medycznej, najmniejsze kwadraty i filtr Kalmana w kalibracji i fuzji czujników).
 
 ## Wspólne narzędzia
 
@@ -59,4 +67,6 @@ M01, M03 i M04 są niezależne i można je przerabiać równolegle; M02 korzysta
 - M05: [GNU Radio](https://wiki.gnuradio.org/index.php?title=GRC), biblioteki `pyadi-iio` (ADALM-Pluto) i `pyrtlsdr` (RTL-SDR); sprzęt: RTL-SDR (odbiór) lub ADALM-Pluto (nadawanie w pętli kablowej).
 - M07: opcjonalnie RTL-SDR z aktywną anteną GPS (nagranie sygnałów GNSS), płytka radaru mmWave z dostępem do surowych danych lub radar FMCW 2,4 GHz z modułów; otwarty odbiornik [GNSS-SDR](https://gnss-sdr.org).
 - M08: otwarty rdzeń 5G [Open5GS](https://open5gs.org) i stacja [srsRAN Project](https://docs.srsran.com/projects/project) (tryb symulowany ZeroMQ lub z USRP).
+- M09: zapisy sygnałów fizjologicznych z [PhysioNet](https://physionet.org/) (pakiet `wfdb`); do projektu — układ AFE do EKG i moduł optyczny PPG zasilane bateryjnie.
+- M10: płytka z IMU (akcelerometr, żyroskop, magnetometr) i mikrokontrolerem; biblioteka [AHRS](https://ahrs.readthedocs.io) do porównań filtrów orientacji.
 - M06: [python-control](https://python-control.readthedocs.io); opcjonalnie PyTorch do rozszerzeń z sieciami neuronowymi, [CMSIS-NN](https://github.com/ARM-software/CMSIS-NN) do wnioskowania int8 na Cortex-M.

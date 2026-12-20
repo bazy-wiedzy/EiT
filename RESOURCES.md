@@ -69,6 +69,7 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [Dive into Deep Learning](https://d2l.ai) | Interaktywna książka z kodem: od regresji do sieci głębokich | M06 |
 | [ESA — GNSS Data Processing, Vol. I (TM-23/1, PDF)](https://gssc.esa.int/navipedia/GNSS_Book/ESA_GNSS-Book_TM-23_Vol_I.pdf) | Nawigacja satelitarna: sygnały, pomiary, pozycjonowanie | M07 |
 | [L. Peterson, O. Sunay — 5G Mobile Networks: A Systems Approach](https://5g.systemsapproach.org) | Architektura 5G, RAN, rdzeń, dezagregacja | M08 |
+| [PhysioNet](https://physionet.org/) | Otwarte bazy sygnałów fizjologicznych (EKG, EEG, PPG, ciśnienie) | M09 |
 | [Analog Devices — The Data Conversion Handbook (W. Kester)](https://www.analog.com/en/resources/technical-books/data-conversion-handbook.html) | Przetworniki A/C i C/A: podstawy, architektury, testowanie, współpraca, zegary | 25 |
 | [D. Banerjee — PLL Performance, Simulation, and Design (Texas Instruments, PDF)](https://www.ti.com/lit/ml/snaa106c/snaa106c.pdf) | Pętle PLL i syntezatory częstotliwości | 25 |
 | [FreeRTOS Kernel Book (GitHub)](https://github.com/FreeRTOS/FreeRTOS-Kernel-Book) | Oficjalny podręcznik FreeRTOS | 26 |
@@ -127,6 +128,8 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [MIT 6.036 Introduction to Machine Learning (2020)](https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/) | Podstawy uczenia maszynowego | M06 |
 | [MIT RES.LL-001 Introduction to Radar Systems (2007)](https://ocw.mit.edu/courses/res-ll-001-introduction-to-radar-systems-spring-2007/) | Radiolokacja: równanie radarowe, detekcja, Doppler, śledzenie | M07 |
 | [MIT RES.LL-003 Build a Small Radar System (2011)](https://ocw.mit.edu/courses/res-ll-003-build-a-small-radar-system-capable-of-sensing-range-doppler-and-synthetic-aperture-radar-imaging-january-iap-2011/) | Budowa radaru FMCW | M07 |
+| [MIT HST.582J Biomedical Signal and Image Processing (2007)](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/) | Przetwarzanie sygnałów i obrazów biomedycznych | M09 |
+| [MIT 6.777J Design and Fabrication of Microelectromechanical Devices (2007)](https://ocw.mit.edu/courses/6-777j-design-and-fabrication-of-microelectromechanical-devices-spring-2007/) | Projektowanie i technologia MEMS | M10 |
 | [MIT 6.011 Signals, Systems and Inference (2018)](https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/) | Procesy losowe w układach LTI, widmo mocy, estymacja | 21 |
 | [nand2tetris](https://www.nand2tetris.org/) | Budowa komputera od bramki NAND w górę; darmowe narzędzia i projekty | 05, 17 |
 | [Stanford EE368 Digital Image Processing — materiały wykładowe](https://web.stanford.edu/class/ee368/handouts.html) | Przetwarzanie i kompresja obrazu, wideo | 27 |
@@ -173,6 +176,11 @@ Moduły odwołują się do konkretnych rozdziałów poniższych materiałów. Tu
 | [3GPP — Rel-20 Planning and Progress](https://www.3gpp.org/news-events/3gpp-news/sa-rel20) | 5G-Advanced i badania 6G w 3GPP | M08 |
 | [IEEE 802.1 TSN Task Group](https://1.ieee802.org/tsn/) | Standardy TSN | M08 |
 | [ITU-T G.694.1 — siatka DWDM](https://handle.itu.int/11.1002/1000/14498) | Siatki częstotliwości DWDM | M08 |
+| [TI SBAA188 — Right-Leg Drive Amplifier](https://www.ti.com/lit/pdf/sbaa188) | Tłumienie zakłóceń w torze EKG | M09 |
+| [TI SLAA655 — SpO2 z AFE4403](https://www.ti.com/lit/pdf/slaa655) | Pulsoksymetria | M09 |
+| [Rozporządzenie (UE) 2017/745 (MDR)](https://eur-lex.europa.eu/eli/reg/2017/745/oj) | Wyroby medyczne w UE | M09 |
+| [MathWorks — Allan Variance for Inertial Sensors](https://www.mathworks.com/help/nav/ug/inertial-sensor-noise-analysis-using-allan-variance.html) | Charakteryzacja szumu żyroskopów | M10 |
+| [S. Madgwick — Open source IMU and AHRS algorithms](https://x-io.co.uk/open-source-imu-and-ahrs-algorithms/) | Filtry orientacji | M10 |
 | [NIST SP 800-57 Part 1 Rev. 5 — zarządzanie kluczami](https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final) | Siła i cykl życia kluczy | 28 |
 | [RFC 9846 — TLS 1.3](https://www.rfc-editor.org/rfc/rfc9846.html) | Specyfikacja TLS 1.3 | 28 |
 | [MCUboot](https://docs.mcuboot.com/) i [Trusted Firmware-M](https://trustedfirmware-m.readthedocs.io/) | Bezpieczny rozruch mikrokontrolerów | 28 |
@@ -223,6 +231,10 @@ Podane z tytułem i autorem — to klasyka, do której odwołuje się większoś
 - M. A. Richards — *Fundamentals of Radar Signal Processing* (przetwarzanie sygnałów radarowych)
 - P. D. Groves — *Principles of GNSS, Inertial, and Multisensor Integrated Navigation Systems* (nawigacja)
 - E. Dahlman, S. Parkvall, J. Sköld — *5G NR: The Next Generation Wireless Access Technology* (5G NR)
+- J. G. Webster (red.) — *Medical Instrumentation: Application and Design* (aparatura medyczna)
+- T. L. Szabo — *Diagnostic Ultrasound Imaging: Inside Out* (ultrasonografia)
+- S. D. Senturia — *Microsystem Design* (MEMS)
+- V. Kempe — *Inertial MEMS: Principles and Practice* (czujniki inercjalne)
 - S. Mangard, E. Oswald, T. Popp — *Power Analysis Attacks* (kanały boczne)
 - N. Mohan — *Electric Machines and Drives: A First Course* (napędy)
 - R. Krishnan — *Permanent Magnet Synchronous and Brushless DC Motor Drives* (PMSM i BLDC)
