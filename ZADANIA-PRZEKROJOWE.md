@@ -253,3 +253,237 @@ Nośna NR 100 MHz, odstęp podnośnych 30 kHz (273 PRB), 4 warstwy, 256QAM, narz
 
 Ze wzoru TS 38.306 bez TDD: ok. 2,34 Gb/s. Udział łącza w dół we wzorcu: $(3 + 10/14)/5 \approx 0\text{,}743$; przepływność ≈ 1,73 Gb/s. To wartość szczytowa przy idealnym kanale blisko stacji; średnia w komórce jest kilkukrotnie niższa ([M08.03](masters/M08-sieci-5g-i-6g/03-zarzadzanie-zasobami-radiowymi.md)).
 </details>
+
+## 21. Szeregowanie zadań w sterowniku silnika
+
+**Moduły:** [26](modules/26-rtos-i-embedded-linux/), [29](modules/29-napedy-elektryczne/), [09](modules/09-mikrokontrolery-embedded/)
+
+Sterownik silnika PMSM na mikrokontrolerze ma cztery zadania okresowe o priorytetach według Rate Monotonic: pętla prądu FOC (okres 100 µs, czas wykonania 40 µs), pętla prędkości (1 ms, 100 µs), obsługa CAN (10 ms, 1 ms) i interfejs użytkownika (100 ms, 5 ms).
+
+a) Oblicz wykorzystanie procesora i porównaj z granicą Liu–Laylanda. b) Wyznacz czasy odpowiedzi zadań. c) Co się stanie, gdy pętlę prądu przeniesie się do przerwania timera z czasem obsługi 40 µs?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $U = 0\text{,}4 + 0\text{,}1 + 0\text{,}1 + 0\text{,}05 = 0\text{,}650$; granica dla 4 zadań $4(2^{1/4} - 1) = 0\text{,}757$ — warunek wystarczający spełniony.
+
+b) Analiza czasu odpowiedzi $R_i = C_i + \sum_{j\in hp(i)}\lceil R_i/T_j\rceil C_j$: FOC 0,040 ms, prędkość 0,180 ms, CAN 2,000 ms, interfejs 14,18 ms — wszystkie mieszczą się w terminach.
+
+c) Przerwanie ma priorytet wyższy niż wszystkie zadania RTOS — dla pozostałych zadań nic się nie zmienia (pętla prądu i tak miała najwyższy priorytet), ale znika narzut przełączania kontekstu i jitter planisty; trzeba tylko pilnować, by przerwanie nie korzystało z blokujących funkcji RTOS i było krótkie.
+</details>
+
+## 22. Kamera IoT: kompresja i wybór łącza
+
+**Moduły:** [27](modules/27-obraz-wideo-kompresja/), [30](modules/30-sieci-przemyslowe-i-iot/), [13](modules/13-telekomunikacja/)
+
+Czujnik na polu uprawnym robi zdjęcie 640 × 480 co godzinę. Po kompresji JPEG średnio 1,5 bitu na piksel. Do wyboru: LoRa (SF7, 125 kHz, ok. 5,5 kb/s), NB-IoT (ok. 60 kb/s) i LTE-M (ok. 300 kb/s, moc nadawania ok. 0,5 W).
+
+a) Jaki jest rozmiar zdjęcia? b) Ile trwa transmisja każdym łączem? c) Ile energii zużywa wysyłanie zdjęć przez LTE-M na dobę?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $640\cdot 480\cdot 1\text{,}5/8 \approx 57\text{,}6$ kB = 56,2 kB (KiB); surowe 8-bitowe zdjęcie w skali szarości — 300 kB.
+
+b) LoRa: ok. 84 s — przy ograniczeniu wypełnienia 1% w paśmie 868 MHz można nadawać ok. 36 s na godzinę, więc LoRa się nie nadaje (to łącze do kilkudziesięciu bajtów); NB-IoT: ok. 7,7 s; LTE-M: ok. 1,5 s.
+
+c) $0\text{,}5\,\text{W}\cdot 1\text{,}5\,\text{s} \approx 0\text{,}77$ J na zdjęcie, 24 zdjęcia ≈ 18,4 J ≈ 1,4 mAh przy 3,6 V na dobę — mniej niż typowy narzut rejestracji w sieci i czuwania modemu; w praktyce dominują stany pośrednie modemu (połączenie, PSM, eDRX), a nie sama transmisja.
+</details>
+
+## 23. Obciążenie magistrali CAN w pojeździe
+
+**Moduły:** [31](modules/31-elektronika-samochodowa/), [30](modules/30-sieci-przemyslowe-i-iot/)
+
+Na magistrali nadwozia pracuje: 20 komunikatów 8-bajtowych co 10 ms, 10 komunikatów 8-bajtowych co 20 ms, 30 komunikatów 4-bajtowych co 100 ms i 40 komunikatów 8-bajtowych co 1 s (ramki standardowe, 11-bitowy identyfikator).
+
+a) Ile bitów ma w najgorszym przypadku ramka 8-bajtowa (z bitami wypychanymi)? b) Jakie jest obciążenie magistrali przy 500 kb/s i 250 kb/s? c) Co zrobić, gdy obciążenie jest za duże?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $47 + 64 + \lfloor(34 + 64 - 1)/4\rfloor = 135$ bitów, czyli 270 µs przy 500 kb/s.
+
+b) Ok. 371 kb/s: przy 500 kb/s obciążenie 74,3% (powyżej typowej granicy projektowej ok. 50–70% — opóźnienia komunikatów o niskim priorytecie rosną), przy 250 kb/s — 149%, czyli niemożliwe.
+
+c) Zmniejszyć częstotliwość mniej ważnych komunikatów, połączyć kilka sygnałów w jedną ramkę, podzielić sieć na dwie magistrale z bramą albo przejść na CAN FD (do 64 B danych i szybsza faza danych) lub Ethernet w architekturze strefowej.
+</details>
+
+## 24. Fotowoltaika z magazynem energii w domu
+
+**Moduły:** [32](modules/32-fotowoltaika-i-magazyny-energii/), [15](modules/15-energoelektronika-zasilanie/), [01](modules/01-teoria-obwodow/)
+
+Instalacja 6 kWp daje ok. 1000 kWh/kWp rocznie; dom zużywa 4500 kWh. Bez magazynu bezpośrednio zużywa się 30% produkcji. Dodano magazyn 10 kWh (DoD 90%, sprawność cyklu 92%), który wykonuje ok. 200 pełnych cykli równoważnych rocznie.
+
+a) Oblicz autokonsumpcję i samowystarczalność z magazynem. b) Jaki prąd płynie z falownika 6 kW jednofazowego i trójfazowego? c) Po ilu latach magazyn osiągnie 6000 cykli i co wtedy ograniczy jego życie?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) Produkcja 6000 kWh, bez magazynu zużywa się 1800 kWh. Magazyn przesuwa ok. $200\cdot 9\cdot 0\text{,}92 \approx 1656$ kWh. Autokonsumpcja $(1800 + 1656)/6000 \approx 58\%$, samowystarczalność $3456/4500 \approx 77\%$ (w praktyce mniej — zimą produkcja nie wystarcza, by magazyn się zapełniał, a latem jest za mały na nadwyżki).
+
+b) Jednofazowo 6000/230 ≈ 26,1 A; trójfazowo $6000/(\sqrt3\cdot 400) \approx 8\text{,}7$ A na fazę.
+
+c) Po ok. 30 latach — wcześniej o życiu ogniw zdecyduje starzenie kalendarzowe (zwykle 10–20 lat), zależne od temperatury i średniego stanu naładowania.
+</details>
+
+## 25. Niezawodność sterownika z redundancją
+
+**Moduły:** [33](modules/33-testowanie-i-niezawodnosc/), [31](modules/31-elektronika-samochodowa/)
+
+Kanał sterownika ma intensywności uszkodzeń: mikrokontroler 50 FIT, przetwornica 120 FIT, kondensatory elektrolityczne 200 FIT, złącza 30 FIT, pozostałe elementy 100 FIT.
+
+a) Oblicz MTBF kanału i prawdopodobieństwo przetrwania 10 lat pracy ciągłej. b) Jak zmienia się to dla dwóch kanałów równoległych (wystarczy jeden sprawny)? c) Uwzględnij 5% uszkodzeń o wspólnej przyczynie (model β).
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $\lambda$ = 500 FIT = $5\cdot 10^{-7}$ 1/h, MTBF = $2\cdot 10^6$ h (ok. 228 lat — to nie jest czas życia, tylko odwrotność intensywności w okresie uszkodzeń losowych); $R(87\,600\,\text{h}) = e^{-0\text{,}0438} \approx 0\text{,}9571$.
+
+b) $1 - (1 - 0\text{,}9571)^2 \approx 0\text{,}99816$ — prawdopodobieństwo awarii spada z 4,3% do 0,18%.
+
+c) $R = e^{-\beta\lambda t}\left[1 - (1 - e^{-(1 - \beta)\lambda t})^2\right] \approx 0\text{,}99615$ — wspólne przyczyny (zasilanie, temperatura, błąd projektowy) podwajają ryzyko awarii; dlatego w systemach bezpieczeństwa stosuje się różnorodność i rozdzielenie kanałów.
+</details>
+
+## 26. Bezpieczny rozruch i ochrona urządzenia
+
+**Moduły:** [28](modules/28-bezpieczenstwo-i-kryptografia/), [26](modules/26-rtos-i-embedded-linux/)
+
+Mikrokontroler przy każdym starcie sprawdza skrót SHA-256 obrazu programu 1 MiB i podpis ECDSA P-256 (ok. 30 ms). Urządzenie ma też PIN serwisowy.
+
+a) Ile trwa liczenie skrótu przy 20 MB/s (programowo) i 100 MB/s (akcelerator)? b) Jakie jest prawdopodobieństwo odgadnięcia 4-cyfrowego PIN-u przy blokadzie po 10 próbach? Ile średnio trwa atak na PIN 6-cyfrowy przy jednej próbie na sekundę bez blokady? c) Ile trwałby atak siłowy na klucz 128-bitowy przy $10^{12}$ prób na sekundę?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) 52,4 ms i 10,5 ms; razem z weryfikacją podpisu rozruch wydłuża się o ok. 40–80 ms.
+
+b) 10/10 000 = 0,1%; 6 cyfr bez blokady: średnio $5\cdot 10^5$ s ≈ 5,8 dnia — blokada i opóźnienia po błędnych próbach są konieczne.
+
+c) Średnio $2^{127}/10^{12}$ s ≈ $5\text{,}4\cdot 10^{18}$ lat — klucz jest bezpieczny; atakuje się więc implementację (kanały boczne, wstrzykiwanie błędów, wyciek klucza), a nie samą kryptografię.
+</details>
+
+## 27. Sieć neuronowa na mikrokontrolerze
+
+**Moduły:** [M11](masters/M11-akceleratory-ai-w-sprzecie/), [M10](masters/M10-mems-i-czujniki-inteligentne/), [09](modules/09-mikrokontrolery-embedded/)
+
+Model rozpoznawania gestów z IMU ma 1 milion wag int8 i wymaga 50 milionów operacji MAC na wnioskowanie.
+
+a) Ile trwa wnioskowanie na Cortex-M4 80 MHz, Cortex-M7 480 MHz (oba ok. 2 MAC na takt z SIMD) i NPU 0,5 TOPS wykorzystanej w 25%? b) Ile energii zużywa wnioskowanie na Cortex-M4 pobierającym 15 mW? c) Czy model zmieści się w pamięci i co ogranicza wydajność?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) M4: $50\cdot 10^6/(80\cdot 10^6\cdot 2) \approx 312$ ms; M7: ok. 52 ms; NPU: ok. 0,2 ms.
+
+b) $15\,\text{mW}\cdot 0\text{,}312\,\text{s} \approx 4\text{,}7$ mJ — przy jednym wnioskowaniu na sekundę to średnio ok. 4,7 mW, więcej niż sam czujnik.
+
+c) Wagi zajmują ok. 977 kB — muszą być we flash (pamięć RAM mikrokontrolera to zwykle kilkaset kB, potrzebna na aktywacje). Intensywność arytmetyczna ok. 100 operacji na bajt wag jest wysoka, więc na mikrokontrolerze ograniczeniem jest moc obliczeniowa, a przy NPU — szybkość odczytu wag z flash. Mniejszy model (lub kwantyzacja 4-bitowa i przycinanie) jest zwykle lepszym rozwiązaniem niż szybszy procesor.
+</details>
+
+## 28. Optyka w klastrze obliczeniowym
+
+**Moduły:** [M12](masters/M12-fotonika-krzemowa/), [M11](masters/M11-akceleratory-ai-w-sprzecie/), [14](modules/14-sieci-telekomunikacyjne/)
+
+Klaster ma 1024 akceleratory, każdy z łączem sieciowym 3,2 Tb/s. Łącza do przełączników są optyczne (moduły 1,6T-DR8, 500 m).
+
+a) Ile modułów potrzeba po stronie akceleratorów? b) Ile mocy pobiera optyka (oba końce łącza) przy 15 pJ/bit (moduły z DSP) i 5 pJ/bit (optyka współpakowana)? c) Ułóż budżet strat łącza: dwa złącza po 0,5 dB, 0,5 km włókna po 0,4 dB/km, dwa połączenia spawane lub panelowe po 0,3 dB.
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $1024\cdot 3\text{,}2/1\text{,}6 = 2048$ modułów (i tyle samo portów po stronie przełączników).
+
+b) $1024\cdot 3\text{,}2\cdot 10^{12}\cdot 2\cdot 15\cdot 10^{-12} \approx 98$ kW; przy 5 pJ/bit — ok. 33 kW. Różnica 65 kW to dodatkowo chłodzenie — dlatego energia na bit jest kluczowym parametrem.
+
+c) $2\cdot 0\text{,}5 + 0\text{,}5\cdot 0\text{,}4 + 2\cdot 0\text{,}3 = 1\text{,}8$ dB — mało w porównaniu z typowym budżetem kilku dB; w łączach krótkich więcej zjadają kary od dyspersji, odbić i przesłuchów niż samo włókno.
+</details>
+
+## 29. CubeSat obserwacyjny: ile zdjęć dziennie?
+
+**Moduły:** [M13](masters/M13-elektronika-kosmiczna/), [13](modules/13-telekomunikacja/), [27](modules/27-obraz-wideo-kompresja/)
+
+Kamera 12 Mpx (4000 × 3000, 12 bitów na piksel) z kompresją 4:1. Satelita ma ok. 26 minut kontaktu dziennie ze stacją (80% czasu użyteczne).
+
+a) Ile zajmuje zdjęcie? b) Ile zdjęć dziennie można pobrać łączem S 2 Mb/s, a ile łączem X 50 Mb/s? c) Co jeszcze ogranicza liczbę zdjęć?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $4000\cdot 3000\cdot 12/8/4 = 4\text{,}5$ MB.
+
+b) S: $2\cdot 10^6\cdot 1560\cdot 0\text{,}8/8 \approx 312$ MB → ok. 69 zdjęć; X: ok. 7,8 GB → ok. 1733 zdjęć.
+
+c) Energia (kamera, komputer i nadajnik X pobierają kilka–kilkanaście W), pamięć pokładowa, czas przetwarzania i kompresji na pokładzie, orientacja satelity (nie można jednocześnie fotografować i celować anteną), liczba stacji naziemnych i przydział częstotliwości.
+</details>
+
+## 30. Tor odczytu kubitu nadprzewodzącego
+
+**Moduły:** [M14](masters/M14-technika-kwantowa/), [12](modules/12-technika-wcz-rf/), [21](modules/21-procesy-losowe-szum/)
+
+Odczyt kubitu odbywa się przy 7 GHz. Tor: kwantowo ograniczony wzmacniacz parametryczny (20 dB) przy 10 mK, potem wzmacniacz HEMT o temperaturze szumowej 2,5 K.
+
+a) Ile wynosi granica kwantowa temperatury szumowej? b) Policz temperaturę szumową toru z JPA i bez niego. c) Odczyt z JPA trwa 300 ns. Ile musiałby trwać bez JPA przy tym samym SNR i jaki byłby błąd od relaksacji przy $T_1$ = 100 µs?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $hf/(2k) \approx 168$ mK.
+
+b) Z JPA: $0\text{,}168 + 2\text{,}5/100 \approx 0\text{,}193$ K; bez JPA: 2,5 K — ok. 13 razy więcej.
+
+c) Czas pomiaru dla stałego SNR rośnie proporcjonalnie do temperatury szumowej: ok. 3,9 µs; błąd od relaksacji $\tau/(2T_1) \approx 1\text{,}9\%$ — za dużo dla korekcji błędów, stąd wzmacniacze parametryczne są koniecznością.
+</details>
+
+## 31. Radar samochodowy i transmisja listy obiektów
+
+**Moduły:** [M07](masters/M07-radiolokacja-i-radionawigacja/), [31](modules/31-elektronika-samochodowa/)
+
+Radar FMCW 77 GHz używa przemiatania 1 GHz i co 50 ms wysyła listę do 64 obiektów po 16 bajtów magistralą CAN FD (faza arbitrażu 500 kb/s, faza danych 2 Mb/s).
+
+a) Jaka jest rozdzielczość odległości? b) Jaka przepływność jest potrzebna? c) Jaką część magistrali zajmie radar, jeśli ramka 64 B trwa ok. 367 µs?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $c/(2B) = 15$ cm.
+
+b) $64\cdot 16 = 1024$ B co 50 ms → ok. 164 kb/s — klasyczny CAN 500 kb/s byłby zajęty w ponad 1/3 przez sam radar (z narzutem ramek 8-bajtowych — więcej).
+
+c) 16 ramek po 64 B: $16\cdot 367\,\mu\text{s}/50\,\text{ms} \approx 11\text{,}7\%$ — akceptowalne; przy kilku radarach i kamerach stosuje się Automotive Ethernet.
+</details>
+
+## 32. Orientacja satelity w cieniu Ziemi
+
+**Moduły:** [M13](masters/M13-elektronika-kosmiczna/), [M10](masters/M10-mems-i-czujniki-inteligentne/), [M01](masters/M01-estymacja-detekcja-filtracja/)
+
+W cieniu (35,6 min) satelita traci czujnik Słońca i propaguje orientację żyroskopem MEMS o błądzeniu kątowym 0,15 °/√h i niestabilności biasu 3 °/h.
+
+a) Jaki błąd wnosi błądzenie kątowe? b) Jaki błąd daje niekompensowany bias 3 °/h, a jaki bias po kalibracji w filtrze Kalmana do 0,3 °/h? c) Co z tego wynika dla projektu ADCS?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $0\text{,}15\cdot\sqrt{0\text{,}593} \approx 0\text{,}12°$.
+
+b) $3\cdot 0\text{,}593 \approx 1\text{,}8°$; po kalibracji ok. 0,18°.
+
+c) Dominuje bias, a nie szum — filtr Kalmana estymujący bias żyroskopu w nasłonecznieniu (z czujników Słońca i magnetometru) jest ważniejszy niż lepszy (droższy) żyroskop; dla dokładności ułamków stopnia w cieniu potrzebny jest gwiazdowy czujnik orientacji.
+</details>
+
+## 33. Bezprzewodowy holter EKG
+
+**Moduły:** [M09](masters/M09-aparatura-biomedyczna/), [30](modules/30-sieci-przemyslowe-i-iot/), [25](modules/25-przetworniki-ac-ca-pll/)
+
+Rejestrator EKG próbkuje 3 odprowadzenia z częstotliwością 250 Hz i rozdzielczością 12 bitów, przesyła dane przez BLE. Średni pobór: układ analogowy 0,3 mA, radio BLE 0,12 mA, mikrokontroler 0,05 mA.
+
+a) Jaka przepływność jest potrzebna? b) Ile czasu wytrzyma bateria CR2032 (220 mAh), a ile akumulator 150 mAh? c) Jak wydłużyć czas pracy?
+
+<details>
+<summary>Rozwiązanie</summary>
+
+a) $3\cdot 250\cdot 12 = 9$ kb/s — bez problemu mieści się w BLE (setki kb/s), ale ramki trzeba buforować i wysyłać paczkami.
+
+b) Średni prąd 0,47 mA: CR2032 ok. 468 h (19,5 dnia, w praktyce mniej — bateria pastylkowa źle znosi impulsy prądu radia), akumulator 150 mAh — ok. 13 dni.
+
+c) Zapisywać do pamięci flash i wysyłać rzadko większe porcje (radio pracuje krócej), kompresować bezstratnie (różnice próbek), wysyłać tylko zdarzenia wykryte na urządzeniu (QRS, arytmie), zmniejszyć prąd układu analogowego (nowoczesne AFE poniżej 0,1 mA na kanał).
+</details>
