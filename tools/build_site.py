@@ -106,7 +106,8 @@ shutil.rmtree(OUT, ignore_errors=True)
 pliki = (PLIKI_GLOWNE + sorted(glob.glob("modules/*/*.md", root_dir=ROOT))
          + sorted(glob.glob("modules/*/*/*.md", root_dir=ROOT))         # np. szablony modułu 18
          + ["masters/README.md"] + sorted(glob.glob("masters/*/*.md", root_dir=ROOT))
-         + ["sciagi/README.md"] + sorted(glob.glob("sciagi/[0-9M]*.md", root_dir=ROOT)))
+         + ["sciagi/README.md"] + sorted(glob.glob("sciagi/[0-9M]*.md", root_dir=ROOT))
+         + ["laboratorium/README.md"] + sorted(glob.glob("laboratorium/L*.md", root_dir=ROOT)))
 for p in pliki:
     kopiuj(p)
 
@@ -131,6 +132,8 @@ nav += ["  - Ścieżka magisterska:", "    - masters/index.md"]
 nav += menu_modulow("masters")
 nav += ["  - Ściągi wzorów:", "    - sciagi/index.md"]
 nav += [f'    - "{tytul(t).replace("Ściąga: ", "")}": {t}' for t in sorted(glob.glob("sciagi/[0-9M]*.md", root_dir=ROOT))]
+nav += ["  - Laboratorium domowe:", "    - laboratorium/index.md"]
+nav += [f'    - "{tytul(t)}": {t}' for t in sorted(glob.glob("laboratorium/L*.md", root_dir=ROOT))]
 nav += ["  - Materiały:", "    - Źródła: RESOURCES.md", "    - Narzędzia: TOOLS.md", "    - Słowniczek PL–EN: SLOWNICZEK.md",
         "    - Zadania przekrojowe: ZADANIA-PRZEKROJOWE.md", "    - Licencja: LICENSE.md"]
 
